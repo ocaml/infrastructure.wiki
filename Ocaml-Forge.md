@@ -1,6 +1,4 @@
-# OCaml Forge
-
-OCaml Forge is a free service to OCaml developers of open-source libraries, offering easy access to source control management, mailing lists and bug tracking infrastructure.
+[OCaml Forge](http://forge.ocaml.org) is a free service to OCaml developers of open-source libraries, offering easy access to source control management, mailing lists and bug tracking infrastructure.
 
 ## Machines
 
