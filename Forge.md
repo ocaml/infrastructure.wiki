@@ -27,3 +27,5 @@ Is on the `forge-private` VLAN at 192.168.3.1.
 *Access:* Sylvain Le Gall and Anil Madhavapeddy.
 
 *Backups:* todo
+
+*Customisation*:  Rackspace [guest agent](http://www.rackspace.com/knowledge_center/article/install-the-cloud-monitoring-agent) installed.
