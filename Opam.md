@@ -6,7 +6,7 @@ OPAM is a source-base package manager for OCaml. It supports multiple simultaneo
 
 It is currently hosted on the machine serving [http://www.ocamlpro.com].
 
-### Desired ressources
+### Needed ressources
 
 * an SSL certificate
 * an `opam.ocaml.org` dns entry
