@@ -10,6 +10,8 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[OCamlot]]
 
+## [[OPAM]]
+
 ## [[Forge]]
 
 ## [[Git source mirroring]]
