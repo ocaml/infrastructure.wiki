@@ -8,9 +8,22 @@ OCaml Forge is a free service to OCaml developers of open-source libraries, offe
 
 ### Rackspace Cloud
 
-* `forge-serv1.ocaml.org`
+#### forge-serv1.ocaml.org
 
-*    `forge-ssh.ocaml.org`
-      Setup: Runs Debian 7 (Wheezy), 512 MB RAM, 20 GB Disk, Chicago zone.  Is on the `forge-private` VLAN at 192.168.3.1.
-      Access: Sylvain Le Gall and Anil Madhavapeddy.
+*Setup:* Runs Debian 7 (Wheezy), 4096 MB RAM, 160 GB Disk, Chicago zone.
 
+Is on the `forge-private` VLAN at 192.168.3.2.
+
+*Access:* Sylvain Le Gall and Anil Madhavapeddy.
+
+*Backups:* todo
+
+#### forge-ssh.ocaml.org
+
+*Setup:* Runs Debian 7 (Wheezy), 512 MB RAM, 20 GB Disk, Chicago zone.
+
+Is on the `forge-private` VLAN at 192.168.3.1.
+
+*Access:* Sylvain Le Gall and Anil Madhavapeddy.
+
+*Backups:* todo
