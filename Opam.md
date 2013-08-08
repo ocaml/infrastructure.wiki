@@ -8,6 +8,6 @@ It is currently hosted on the machine serving [http://www.ocamlpro.com].
 
 ### Needed ressources
 
-* an SSL certificate
-* an `opam.ocaml.org` dns entry
-* a VM running nginx for downloads
+* SSL certificate
+* `opam.ocaml.org` DNS entry
+* VM running nginx for downloads
