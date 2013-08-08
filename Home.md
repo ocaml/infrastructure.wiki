@@ -10,7 +10,7 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[OCamlot]]
 
-## [[OCamlForge]]
+## [[Forge]]
 
 ## [[Git source mirroring]]
 
