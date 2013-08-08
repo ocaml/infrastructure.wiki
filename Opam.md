@@ -4,7 +4,7 @@ OPAM is a source-base package manager for OCaml. It supports multiple simultaneo
 
 ### Current Hosting (physical)
 
-It is currently hosted by OCamlPro on the machine serving http://www.ocamlpro.com.
+The "official" meta-data repository is currently hosted by OCamlPro at http://opam.ocamlpro.com.
 
 ### Needed Ressources
 
