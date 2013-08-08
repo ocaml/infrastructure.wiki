@@ -4,7 +4,9 @@ OCaml Forge is a free service to OCaml developers of open-source libraries, offe
 
 ## Machines
 
-* It is currently hosted on two physical machines hosted by Sylvain Le Gall.  They are in some danger of crashing imminently, and so are being migrated to Rackspace Cloud.
+### Current Hosting (physical)
+
+It is currently hosted on two physical machines hosted by Sylvain Le Gall.  They are in some danger of crashing imminently, and so are being migrated to Rackspace Cloud.
 
 ### Rackspace Cloud
 
