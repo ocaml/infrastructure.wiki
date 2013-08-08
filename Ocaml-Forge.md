@@ -1,0 +1,16 @@
+# OCaml Forge
+
+OCaml Forge is a free service to OCaml developers of open-source libraries, offering easy access to source control management, mailing lists and bug tracking infrastructure.
+
+## Machines
+
+* It is currently hosted on two physical machines hosted by Sylvain Le Gall.  They are in some danger of crashing imminently, and so are being migrated to Rackspace Cloud.
+
+### Rackspace Cloud
+
+* `forge-serv1.ocaml.org`
+
+*    `forge-ssh.ocaml.org`
+      Setup: Runs Debian 7 (Wheezy), 512 MB RAM, 20 GB Disk, Chicago zone.  Is on the `forge-private` VLAN at 192.168.3.1.
+      Access: Sylvain Le Gall and Anil Madhavapeddy.
+
