@@ -18,6 +18,8 @@ Is on the `forge-private` VLAN at 192.168.3.2.
 
 *Backups:* todo
 
+*Customisation*:  Rackspace [guest agent](http://www.rackspace.com/knowledge_center/article/install-the-cloud-monitoring-agent) installed.
+
 #### forge-ssh.ocaml.org
 
 *Setup:* Runs Debian 7 (Wheezy), 512 MB RAM, 20 GB Disk, Chicago zone.
