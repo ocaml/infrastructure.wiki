@@ -12,7 +12,7 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[OCamlForge]]
 
-## [[GitHub source mirroring]]
+## [[Git source mirroring]]
 
 # Proposed Projects
 
