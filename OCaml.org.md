@@ -15,7 +15,7 @@ This machine hosts the future ocaml.org website.
   + `adduser buildpreview` user builds the website from the [redesign](https://github.com/ocaml/ocaml.org/tree/redesign) branch
   + <s>opam using `add-apt-repository ppa:avsm/ppa; apt-get update; apt-get install opam`</s>
   + [opam 1.1.0-RC2](https://github.com/ocaml/opam/archive/1.1.0-RC2.tar.gz) installed with `--prefix /alien` (`/alien` is owned by `buildpreview`)
-  + `opam install mpp omd ocamlnet xmlm ocamlrss` (as `buildpreview`)
+  + `opam install mpp omd ocamlnet xmlm ocamlrss` (as `buildpreview` on the system switch)
   + `aptitude install git`
 
 *Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang.
