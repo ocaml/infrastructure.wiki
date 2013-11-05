@@ -9,9 +9,15 @@ OCaml.org website
 This machine hosts the future ocaml.org website.
 
 *Setup:* Runs Debian 7 (Wheezy), 2GB RAM, 80 GB Disk, UTC.
-  + lighttpd (serving static files from `/var/www/`)
+  + `aptitude install lighttpd` (serving static files from `/var/www/`)
+  + `aptitude install screen`
+  + `aptitude install ocaml` (it's version 3.12.0)
+  + `adduser buildpreview` user builds the website from the [redesign](https://github.com/ocaml/ocaml.org/tree/redesign) branch
+  + <s>opam using `add-apt-repository ppa:avsm/ppa; apt-get update; apt-get install opam`</s>
+  + [opam 1.1.0-RC2](https://github.com/ocaml/opam/archive/1.1.0-RC2.tar.gz) installed with `--prefix /alien` (`/alien` is owned by `buildpreview`)
+  + `opam install mpp omd ocamlnet xmlm ocamlrss` (as `buildpreview`)
+  + `aptitude install git`
 
 *Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang.
 
 *Backups:* todo (currently, it only hosts some generated files)
-
