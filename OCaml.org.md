@@ -22,8 +22,8 @@ This machine hosts the future ocaml.org website.
   + `addgroup buildpreview www-data` (so that `buildpreview` can write in `/var/www`)
   + `aptitude install emacs` (for convenience)
   + `aptitude install curl` (required)
-  + `cd /bin && ln -sf bash sh` (it's currently required by mpp that the shell is not too old-fashioned)
-
+  + `cd /bin && ln -sf bash sh` (it's currently required by mpp that the shell is not too old-fashioned, more precisely, `dash` doesn't work with MPP)
+  + `/home/buildpreview/build_ocaml.org.bash` builds the preview website from https://github.com/ocaml/ocaml.org.git and puts it into `/var/www`.
 
 *Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang.
 
