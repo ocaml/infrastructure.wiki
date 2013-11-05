@@ -20,6 +20,7 @@ This machine hosts the future ocaml.org website.
   + `chown -R www-data:www-data /var/www`
   + `chmod -R g+ws /var/www`
   + `addgroup buildpreview www-data` (so that `buildpreview` can write in `/var/www`)
+  + `aptitude install emacs` (for convenience)
 
 *Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang.
 
