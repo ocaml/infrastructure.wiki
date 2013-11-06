@@ -28,4 +28,4 @@ This machine hosts the future ocaml.org website.
 
 *Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang.
 
-*Backups:* todo (currently, it mostly hosts some generated files)
+*Backups:* todo
