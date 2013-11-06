@@ -20,6 +20,7 @@ This machine hosts the future ocaml.org website.
   + `chown -R www-data:www-data /var/www`
   + `chmod -R g+ws /var/www`
   + `addgroup buildpreview www-data` (so that `buildpreview` can write in `/var/www`)
+  + `aptitude install ntpdate` (+ cronjob to update sync the clock every hour)
   + `aptitude install emacs` (for convenience)
   + `aptitude install curl` (required)
   + `cd /bin && ln -sf bash sh` (it's currently required by mpp that the shell is not too old-fashioned, more precisely, `dash` doesn't work with MPP)
