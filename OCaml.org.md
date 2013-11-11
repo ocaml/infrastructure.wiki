@@ -26,6 +26,6 @@ This machine hosts the future ocaml.org website.
   + `cd /bin && ln -sf bash sh` (it's currently required by mpp that the shell is not too old-fashioned, more precisely, `dash` doesn't work with MPP)
   + `/home/buildpreview/build_ocaml.org.bash` builds the preview website from https://github.com/ocaml/ocaml.org.git and puts it into `/var/www`: a cron-entry launches this job every hour, in case there's already a process that does the job, it exits. This makes the job robust to reboots and to taking-almost-forever-jobs.
 
-*Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang.
+*Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang and Amir Chaudhry.
 
 *Backups:* todo
