@@ -12,6 +12,7 @@ This machine hosts the future ocaml.org website.
   + `aptitude install lighttpd` (serving static files from `/var/www/`)
   + `aptitude install screen`
   + `aptitude install ocaml` (it's version 3.12.0)
+  + `aptitude install camlp4-extra` (needed by tutorials)
   + `adduser buildpreview` user builds the website from the [master](https://github.com/ocaml/ocaml.org/tree/master)  (it used to build from the `redesign` branch)
   + <s>opam using `add-apt-repository ppa:avsm/ppa; apt-get update; apt-get install opam`</s>
   + [opam 1.1.0-RC2](https://github.com/ocaml/opam/archive/1.1.0-RC2.tar.gz) installed with `--prefix /alien` (`/alien` is owned by `buildpreview`)
