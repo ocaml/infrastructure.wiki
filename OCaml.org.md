@@ -28,6 +28,34 @@ This machine hosts the future ocaml.org website.
   + `/home/buildpreview/build_ocaml.org.bash` builds the preview website from https://github.com/ocaml/ocaml.org.git and puts it into `/var/www`: a cron-entry launches this job every hour, in case there's already a process that does the job, it exits. This makes the job robust to reboots and to taking-almost-forever-jobs.
   + `aptitude install libssl-dev` (required)
   +  opam packages: ocamlfind ocamlrss ssl mpp ocamlnet omd xmlm
+  + `aptitude install php5 php5-fpm php5-gd php5-mysql mysql-server` packages to enable PHP5 under `lighttpd` (using `php5-fpm`).  A MySQL root password was created during installation.  To enable PHP5, one must in addition go to `/etc/lighttpd/conf-available`, make a backup copy of `15-fastcgi-php.conf` (say as `15-fastcgi-php-spawnfcgi.conf`) and edit `15-fastcgi-php.conf` so it reads:
+
+    ```
+    fastcgi.server += ( ".php" =>
+            ((
+                    "socket" => "/var/run/php5-fpm.sock",
+                    "broken-scriptfilename" => "enable"
+            ))
+    )
+    ```
+
+    and then issue
+
+    ```
+    lighttpd-enable-mod fastcgi
+    lighttpd-enable-mod fastcgi-php
+    ```
+
+  + Install [Piwik](http://piwik.org/).  First create a MySQL database for it:
+
+    ```
+    $ mysql -p
+    CREATE DATABASE piwik;
+    CREATE USER 'piwik'@'localhost' IDENTIFIED BY 'oo_Stat.';
+    GRANT ALL PRIVILEGES ON piwik.* TO 'piwik'@'localhost' WITH GRANT OPTION;
+    ```
+
+    Then decompress the [Piwik tarball](http://builds.piwik.org/latest.zip) (this will create a `piwik` sub-directory), point your browser to the `piwik/index.php` file, and follow the instructions.
 
 *Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang and Amir Chaudhry and Christophe Troestler.
 
