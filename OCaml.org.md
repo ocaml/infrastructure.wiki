@@ -24,6 +24,9 @@ This machine hosts the future ocaml.org website.
   + `aptitude install ntpdate` (+ cronjob to sync the clock every hour)
   + `aptitude install emacs` (for convenience)
   + `aptitude install curl` (required)
+  + load the private certificate in `/etc/ssl/private/ocaml.org.pem`
+  + `ln -s ../ssl/private/ocaml.org.pem /etc/lighttpd/server.pem`
+  + `ln -s ../conf-available/10-ssl.conf /etc/lighttpd/conf-enabled/`
   + `cd /bin && ln -sf bash sh` (not required anymore)
   + `/home/buildpreview/build_ocaml.org.bash` builds the preview website from https://github.com/ocaml/ocaml.org.git and puts it into `/var/www`: a cron-entry launches this job every hour, in case there's already a process that does the job, it exits. This makes the job robust to reboots and to taking-almost-forever-jobs.
   + `aptitude install libssl-dev` (required)
@@ -57,6 +60,6 @@ This machine hosts the future ocaml.org website.
 
     Then decompress the [Piwik tarball](http://builds.piwik.org/latest.zip) (this will create a `piwik` sub-directory), point your browser to the `piwik/index.php` file, and follow the instructions.
 
-*Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang and Amir Chaudhry and Christophe Troestler.
+*Access:* Ashish Agarwal and Anil Madhavapeddy and Philippe Wang and Amir Chaudhry and Christophe Troestler and David Sheets.
 
 *Backups:* todo
