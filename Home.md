@@ -8,18 +8,25 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[OCaml.org]]
 
-## [[OCamlot]]
-
 ## [[OPAM]]
 
 ## [[Forge]]
 
-## [[Git source mirroring]]
-
 # Proposed Projects
 
-TODO
+## [[OCamlot]]
+
+## [[Git source mirroring]]
 
 # How to Request Resources
 
 We're currently preparing templates of how to request VM resources for your own project.  In the meanwhile, please mail the [infrastructure@lists.ocaml.org](http://lists.ocaml.org/listinfo/infrastructure) and have a chat about what you'd like.  It's generally quite easy to provision a VM for a short period of time, but longer running projects should specify who's in charge, and what the plan is to wind them down in case that person disappears.
+
+When you email the list, try and cover the following points (but please be brief).
+
+- The aims and purpose of the Project (inc name of the sub-domain required)
+- Specific resources required and for how long (e.g VMs)
+- Any impact on or relation to existing Projects (listed above)
+- Information on the initial maintainers
+- Details of proposed licensing arrangements for code/content
+
