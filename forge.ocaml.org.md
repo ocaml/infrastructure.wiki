@@ -1,3 +1,12 @@
+*URL: <http://forge.ocaml.org>*  
+*Maintainers: Sylvain Le Gall*
+
+Includes a number of other subdomains, e.g. `forge-ssh` and `forge-serv1`.
+
+Replacement for forge.ocamlcore.org.
+
+Migration of services from the old forge to the new one is in progress.
+
 [OCaml Forge](http://forge.ocaml.org) is a free service to OCaml developers of open-source libraries, offering easy access to source control management, mailing lists and bug tracking infrastructure.
 
 ## Machines
