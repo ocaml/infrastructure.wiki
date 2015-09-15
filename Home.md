@@ -14,11 +14,19 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[forge.ocaml.org]]
 
+## [[planet.ocaml.org]]
+
+## [[tools.ocaml.org]]
+
 # Proposed Projects
 
 ## [[OCamlot]]
 
 ## [[Git source mirroring]]
+
+# Deprecated Projects
+
+A list of [[deprecated projects]] is kept until the records and resources are freed.
 
 # How to Request Resources
 
@@ -31,4 +39,3 @@ When you email the list, try and cover the following points (but please be brief
 - Any impact on or relation to existing Projects (listed above)
 - Information on the initial maintainers
 - Details of proposed licensing arrangements for code/content
-
