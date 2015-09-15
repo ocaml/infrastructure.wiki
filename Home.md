@@ -10,7 +10,7 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[www.ocaml.org]]
 
-## [[OPAM]]
+## [[opam.ocaml.org]]
 
 ## [[Forge]]
 
