@@ -12,7 +12,7 @@ If you have any questions about this, please either contact the public [infrastr
 
 ## [[opam.ocaml.org]]
 
-## [[Forge]]
+## [[forge.ocaml.org]]
 
 # Proposed Projects
 
