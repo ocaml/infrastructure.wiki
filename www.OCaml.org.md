@@ -1,4 +1,16 @@
-OCaml.org website
+*URL: <http://ocaml.org>*  
+*Maintainers: see <http://ocaml.org/about.html>*
+
+The community website.
+
+The OCaml.org website is a community driven website, created by and for OCaml
+developers and those interested in the language.  Details about the
+Maintainers and contribution process can be found at
+<http://ocaml.org/about.html> and the specific resources via links at:
+<https://github.com/ocaml/infrastructure/wiki>
+
+http://preview.ocaml.org currently redirects to http://ocaml.org
+
 
 ## Machines
 
