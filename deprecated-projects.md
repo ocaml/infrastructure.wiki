@@ -1,5 +1,5 @@
 *A list of sub-domains that we should free up.*  
-*This list is non-exhaustive and the DNS records are be the authoritative source.*
+*This list is non-exhaustive and the DNS records are the authoritative source.*
 
 ### OUD and OUG
 
