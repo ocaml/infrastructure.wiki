@@ -1,5 +1,5 @@
 *URL: <http://ocaml.org>*  
-*Maintainers: see <https://ocaml.org/about.html>*
+*Maintainers: see <https://ocaml.org/about.html>*  
 *Governance: see <https://ocaml.org/governance.html>*
 
 The community website.
