@@ -20,7 +20,7 @@ http://preview.ocaml.org currently redirects to http://ocaml.org
 
 This machine hosts the [ocaml.org](https://ocaml.org) website.
 
-*Setup:* Runs Debian 7 (Wheezy), 2GB RAM, 80 GB Disk, UTC.
+*Setup:* Runs [Debian stable](https://www.debian.org/releases/stable/), 2GB RAM, 80 GB Disk, UTC.
   + `aptitude install lighttpd` (serving static files from `/var/www/`)
   + `aptitude install screen`
   + `aptitude install ocaml` (it's version 3.12.0)
