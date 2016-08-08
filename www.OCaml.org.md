@@ -23,7 +23,7 @@ This machine hosts the [ocaml.org](https://ocaml.org) website.
 *Setup:* Runs [Debian stable](https://www.debian.org/releases/stable/), 2GB RAM, 80 GB Disk, UTC.
   + `aptitude install lighttpd` (serving static files from `/var/www/`)
   + `aptitude install screen`
-  + `aptitude install ocaml` (it's version 3.12.0)
+  + `aptitude install ocaml` (just to get started, we use an opam switch)
   + `aptitude install camlp4-extra` (needed by tutorials)
   + `adduser buildpreview` user builds the website from the [master](https://github.com/ocaml/ocaml.org/tree/master)  (it used to build from the `redesign` branch)
   + <s>opam using `add-apt-repository ppa:avsm/ppa; apt-get update; apt-get install opam`</s>
