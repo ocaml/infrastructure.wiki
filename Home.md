@@ -4,6 +4,10 @@ We would like to thank [Rackspace Cloud](http://rackspace.com/cloud) for generou
 
 If you have any questions about this, please either contact the public [infrastructure@lists.ocaml.org](http://lists.ocaml.org/listinfo/infrastructure) mailing list, or [Anil Madhavapeddy](mailto:anil@recoil.org) if your enquiry is private or is regarding a security issue.
 
+# GitHub Organisations
+
+The primary source of code that drives the infrastructure is the [ocaml/](https://github.com/ocaml) organisation on GitHub. You can find more information about the individual code repositories in [[OCaml-Project-Repositories]].
+
 # Running Projects
 
 ## [[www.ocaml.org]]
