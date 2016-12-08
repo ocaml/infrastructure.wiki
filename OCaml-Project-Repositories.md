@@ -1,3 +1,5 @@
+This is a list of significant repositories held under the [ocaml/](https://github/ocaml/) organisation.  _Maintainers:_ please keep this list up-to-date if you create a new repository or deprecate an existing one.
+
 ## Compiler and Tools
 
 * [/ocaml](https://github.com/ocaml/ocaml): The core OCaml system: Compilers, runtime system and base libraries
