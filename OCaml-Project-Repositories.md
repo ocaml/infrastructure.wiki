@@ -9,6 +9,7 @@ These are the core OCaml compiler and tools. Some components formerly in the mai
 * [/ocaml-manual](https://github.com/ocaml/ocaml-manual): Mirror of the OCaml manual 
 * [/camlp4](https://github.com/ocaml/camlp4): Camlp4: Extensible parsers
 * [/tuareg](https://github.com/ocaml/tuareg): Emacs OCaml mode
+* [/num](https://github.com/ocaml/num): The legacy Num library for arbitrary-precision integer and rational arithmetic
 
 ## Infrastructure  
 * [/ocaml.org](https://github.com/ocaml/ocaml.org): Implementation of the [ocaml.org](http://ocaml.org/) website   
