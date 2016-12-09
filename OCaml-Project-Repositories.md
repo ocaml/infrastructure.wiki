@@ -11,20 +11,24 @@ These are the core OCaml compiler and tools. Some components formerly in the mai
 * [/tuareg](https://github.com/ocaml/tuareg): Emacs OCaml mode
 * [/num](https://github.com/ocaml/num): The legacy Num library for arbitrary-precision integer and rational arithmetic
 
-## Infrastructure  
-* [/ocaml.org](https://github.com/ocaml/ocaml.org): Implementation of the [ocaml.org](http://ocaml.org/) website   
-* [/ocaml.org-media](https://github.com/ocaml/ocaml.org-media): Media files not included in [ocaml.org](https://github.com/ocaml/ocaml.org)  
-* [/ocaml.org-infratest](https://github.com/ocaml/ocaml.org-infratest): Tests for [ocaml.org](http://ocaml.org/) websites and services
+## OPAM Package Manager
+
+[OPAM](https://opam.ocaml.org) is a source-based package manager for OCaml. It supports multiple simultaneous compiler installations, flexible package constraints, and a Git-friendly development workflow.
+
 * [/opam](https://github.com/ocaml/opam): OPAM: Source-based package manager for OCaml
 * [/opam-depext](https://github.com/ocaml/opam-depext): OPAM depext plugin
 * [/opam-file-format](https://github.com/ocaml/opam-file-format): Parser and printer for OPAM file syntax
+* [/opam-rt](https://github.com/ocaml/opam-rt): Regression testing framework for OPAM
+* [/opam2web](https://github.com/ocaml/opam2web): A tool to generate websites from OPAM repositories
+
+## OCaml.org website and Infrastructure  
+* [/ocaml.org](https://github.com/ocaml/ocaml.org): Implementation of the [ocaml.org](http://ocaml.org/) website   
+* [/ocaml.org-media](https://github.com/ocaml/ocaml.org-media): Media files not included in [ocaml.org](https://github.com/ocaml/ocaml.org)  
+* [/ocaml.org-infratest](https://github.com/ocaml/ocaml.org-infratest): Tests for [ocaml.org](http://ocaml.org/) websites and services
 * [/ocaml-logo](https://github.com/ocaml/ocaml-logo): Official logo for OCaml
 * [/ocaml.org-scripts](https://github.com/ocaml/ocaml.org-scripts): Scripts for the ocaml.org infrastructure machines
-* [/opam2web](https://github.com/ocaml/opam2web): A tool to generate websites from OPAM repositories
-* [/opam-rt](https://github.com/ocaml/opam-rt): Regression testing framework for OPAM
 * [/platform-blog](https://github.com/ocaml/platform-blog): OPAM blog
 * [/precheck](https://github.com/ocaml/precheck): Send large patches to CI before they are pushed to the main repository
-* [/ocaml-re](https://github.com/ocaml/ocaml-re): Pure OCaml regular expressions
 
 # Containers and Continuous Integration
 
@@ -44,6 +48,7 @@ These are a combination of [Docker](http://docker.com) containers (published and
 * [/oasis-db](https://github.com/ocaml/oasis-db): Database of OCaml packages using OASIS
 * [/oasis-website](https://github.com/ocaml/oasis-website): Website for [OASIS](http://oasis.forge.ocamlcore.org)
 * [/omd](https://github.com/ocaml/omd): Pure OCaml extensible markdown library
+* [/ocaml-re](https://github.com/ocaml/ocaml-re): Pure OCaml regular expressions
 
 ## Uncategorised
 * [/uchar](https://github.com/ocaml/uchar): Uchar compatibility library
