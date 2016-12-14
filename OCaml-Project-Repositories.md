@@ -19,6 +19,7 @@ These are the core OCaml compiler and tools. Some components formerly in the mai
 
 * [/opam](https://github.com/ocaml/opam): OPAM: Source-based package manager for OCaml
 * [/opam-depext](https://github.com/ocaml/opam-depext): OPAM depext plugin
+* [/opam-publish](https://github.com/ocaml/opam-publish): OPAM package publishing plugin
 * [/opam-file-format](https://github.com/ocaml/opam-file-format): Parser and printer for OPAM file syntax
 * [/opam-rt](https://github.com/ocaml/opam-rt): Regression testing framework for OPAM
 * [/opam2web](https://github.com/ocaml/opam2web): A tool to generate websites from OPAM repositories
