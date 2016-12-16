@@ -12,6 +12,7 @@ These are the core OCaml compiler and tools. Some components formerly in the mai
 * [/zarith](https://github.com/ocaml/zarith): implements arithmetic and logical operations over arbitrary-precision integers and rational numbers
 * [/num](https://github.com/ocaml/num): legacy Num library for arbitrary-precision integer and rational arithmetic
 * [/dbm](https://github.com/ocaml/dbm): legacy CamlDBM library for accessing NDBM/GDBM database files
+* [/merlin](https://github.com/ocaml/merlin): IDE services for OCaml code
 
 ## OPAM Package Manager
 
