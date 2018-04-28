@@ -122,7 +122,7 @@ Using the multiarch images is simple, as the correct one will be selected depend
 Development Versions of the Compiler
 ====================================
 
-You can also access development versions of the OCaml compiler (currently ) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  Since these are not intended to be long-term supported containers, you must reference the distribution and ocaml version explicitly in the tag, by using the form `distro-VERSION-ocaml-VERSION`.  For example:
+You can also access development versions of the OCaml compiler (currently 4.08.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  Since these are not intended to be long-term supported containers, you must reference the distribution and ocaml version explicitly in the tag, by using the form `distro-VERSION-ocaml-VERSION`.  For example:
 
 ```
 $ docker run -it ocaml/opam2-staging:debian-9-ocaml-4.07 opam switch
