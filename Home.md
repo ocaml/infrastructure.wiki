@@ -22,6 +22,8 @@ The primary source of code that drives the infrastructure is the [ocaml/](https:
 
 ## [[tools.ocaml.org]]
 
+## [[discord.ocaml.org]]
+
 # Proposed Projects
 
 ## [[OCamlot]]
