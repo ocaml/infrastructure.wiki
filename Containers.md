@@ -87,7 +87,7 @@ Distribution | Tag | Architectures | Command
 | Debian Stable | `debian-stable` | amd64 arm64 | `docker run ocaml/opam2:debian-stable`
 | OracleLinux 7 | `oraclelinux` | amd64 | `docker run ocaml/opam2:oraclelinux`
 | OpenSUSE 42.3 | `opensuse` | amd64 | `docker run ocaml/opam2:opensuse`
-| Fedora 27 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
+| Fedora 28 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
 | Ubuntu 17.10 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
 | Ubuntu 16.04 | `ubuntu-lts` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-lts`
 
@@ -103,6 +103,7 @@ Distribution | Tag | Architectures | Command
 | Debian Testing | `debian-testing` | amd64 | `docker run ocaml/opam2:debian-testing`
 | Debian Unstable | `debian-unstable` | amd64 | `docker run ocaml/opam2:debian-unstable`
 | Fedora 27 | `fedora-27` | amd64 | `docker run ocaml/opam2:fedora-27`
+| Fedora 28 | `fedora-28` | amd64 | `docker run ocaml/opam2:fedora-28`
 | OracleLinux 7 | `oraclelinux-7` | amd64 | `docker run ocaml/opam2:oraclelinux-7`
 | OpenSUSE 42.3 | `opensuse-42.3` | amd64 | `docker run ocaml/opam2:opensuse-42.3`
 | Ubuntu 12.04 | `ubuntu-12.04` | amd64 | `docker run ocaml/opam2:ubuntu-12.04`
