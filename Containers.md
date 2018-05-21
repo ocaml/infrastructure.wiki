@@ -88,8 +88,8 @@ Distribution | Tag | Architectures | Command
 | OracleLinux 7 | `oraclelinux` | amd64 | `docker run ocaml/opam2:oraclelinux`
 | OpenSUSE 42.3 | `opensuse` | amd64 | `docker run ocaml/opam2:opensuse`
 | Fedora 28 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
-| Ubuntu 17.10 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
-| Ubuntu 16.04 | `ubuntu-lts` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-lts`
+| Ubuntu 18.04 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
+| Ubuntu 18.04 | `ubuntu-lts` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-lts`
 
 The tags above are for the latest version of the distribution, and are upgraded to the latest upstream stable releases.  You can also select a specific version number in the tag name to obtain a particular OS release.  However, these will eventually time out once they are out of their support window, so try to use the version-free aliases described earlier unless you really know that you want a specific release.  When a specific release does time out, the container will be replaced by one that always displays an error message requesting you to upgrade your CI script.
 
@@ -106,10 +106,8 @@ Distribution | Tag | Architectures | Command
 | Fedora 28 | `fedora-28` | amd64 | `docker run ocaml/opam2:fedora-28`
 | OracleLinux 7 | `oraclelinux-7` | amd64 | `docker run ocaml/opam2:oraclelinux-7`
 | OpenSUSE 42.3 | `opensuse-42.3` | amd64 | `docker run ocaml/opam2:opensuse-42.3`
-| Ubuntu 12.04 | `ubuntu-12.04` | amd64 | `docker run ocaml/opam2:ubuntu-12.04`
 | Ubuntu 14.04 | `ubuntu-14.04` | amd64 | `docker run ocaml/opam2:ubuntu-14.04`
 | Ubuntu 16.04 | `ubuntu-16.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-16.04`
-| Ubuntu 17.10 | `ubuntu-17.10` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-17.10`
 | Ubuntu 18.04 | `ubuntu-18.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-18.04`
 
 
