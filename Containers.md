@@ -84,7 +84,7 @@ Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
 | Alpine 3.7 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
 | CentOS 7 | `centos` | amd64 | `docker run ocaml/opam2:centos`
-| Debian Stable | `debian-stable` | amd64 arm64 | `docker run ocaml/opam2:debian-stable`
+| Debian Stable | `debian-stable` | amd64 arm64 ppc64le | `docker run ocaml/opam2:debian-stable`
 | OracleLinux 7 | `oraclelinux` | amd64 | `docker run ocaml/opam2:oraclelinux`
 | OpenSUSE 42.3 | `opensuse` | amd64 | `docker run ocaml/opam2:opensuse`
 | Fedora 28 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
@@ -98,8 +98,8 @@ Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
 | Alpine 3.7 | `alpine-3.7` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.7`
 | CentOS 7 | `centos-7` | amd64 | `docker run ocaml/opam2:centos-7`
-| Debian 9 (Stretch) | `debian-9` | amd64 arm64 | `docker run ocaml/opam2:debian-9`
-| Debian 8 (Jessie) | `debian-8` | amd64 arm64 | `docker run ocaml/opam2:debian-8`
+| Debian 9 (Stretch) | `debian-9` | amd64 arm64 ppc64le | `docker run ocaml/opam2:debian-9`
+| Debian 8 (Jessie) | `debian-8` | amd64 | `docker run ocaml/opam2:debian-8`
 | Debian Testing | `debian-testing` | amd64 | `docker run ocaml/opam2:debian-testing`
 | Debian Unstable | `debian-unstable` | amd64 | `docker run ocaml/opam2:debian-unstable`
 | Fedora 27 | `fedora-27` | amd64 | `docker run ocaml/opam2:fedora-27`
