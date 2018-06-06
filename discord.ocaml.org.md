@@ -1,6 +1,6 @@
 # Discord OCaml Bot Server
 
-Address: discord.ocaml.org or 162.209.96.108
+Address: `discord.ocaml.org` or `162.209.96.108`
 
 This machine is used for creating bots to support the Discord chat server. This machine has an `ocaml` user. Currently, the machine is only accessible via `ssh` by Anil and Yotam Barnoy (yotambarnoy at gmail.com). Email them for access. 
 
