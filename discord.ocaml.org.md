@@ -13,7 +13,7 @@ This machine is used for creating bots to support the Discord chat server. This 
 * Making sure pm2 can restart the daemon as needed requires `pm2 startup`, copying and pasting the command, and then `pm2 save`. This should not need doing again.
 
 ## Discord RSS Bot
-* The current RSS bot uses code from https://github.com/benji7425/discord-bot-rss-feed.
+* The current RSS bot uses code from https://github.com/bluddy/discord-bot-rss-feed
 * The bot sits at ~/source/discord-rss.
 * Installing the bot is just a matter of calling `npm install`, and running it is just `npm start`.
-* Like the IRC bot, this bot is turned into a persistent daemon with `pm2`. 
+* Like the IRC bot, this bot is turned into a persistent daemon with `pm2`. It should be resilient to reboots.
