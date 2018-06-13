@@ -1,0 +1,15 @@
+*This page is work in progress, by @avsm*
+
+There is a hosted machine cluster operated by OCaml Labs that runs regular health checks against the opam package repository, and also runs 'cron' jobs to keep the operational side of things running.
+
+Users can access this information through a variety of mechanisms:
+
+- the [opam-ci](#opam-ci) tool
+
+## Opam CI
+
+```
+opam ci --help
+opam ci status
+opam ci logs <pkg>
+```
