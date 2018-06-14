@@ -10,7 +10,7 @@ The `opam ci` plugin comes to the rescue!  The remainder of this page describes
 its [uses](#uses), how to [triage issues](#identifying-issues) and then [fix them](#fixing-issues).
 
 <p align="center">
-  <img width="600" src="https://raw.githubusercontent.com/ocaml/obi/asciiterm/opam-ci.svg">
+  <img width="600" src="https://github.com/ocaml/obi/raw/asciicast/opam-ci.svg">
 </p>
 
 
