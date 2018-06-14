@@ -9,6 +9,8 @@ opam package database now contains thousands of revisions of OCaml source code.
 The `opam ci` plugin comes to the rescue!  The remainder of this page describes
 its [uses](#uses), how to [triage issues](#identifying-issues) and then [fix them](#fixing-issues).
 
+<a href="https://asciinema.org/a/UVcGD5eGgqJGZ8fNaiy7g75lF.png?cols=101"><img src="https://asciinema.org/a/UVcGD5eGgqJGZ8fNaiy7g75lF.png?cols=101" width="836"/></a>
+
 `opam-ci` provides an interface to the opam2 continuous integration cluster,
 which regularly rebuilds the full package repository across a variety of OCaml
 compiler versions, operating system distributions and CPU architectures. These
