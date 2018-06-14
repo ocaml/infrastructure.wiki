@@ -1,3 +1,5 @@
+*From: [OCaml Build Infrastructure](https://github.com/ocaml/infrastructure/wiki/OCaml-Build-Infrastructure)*
+
 Have you submitted a new opam package after testing it on your desktop, and
 then wondered if it builds on OpenSUSE or CentOS, or on an ARM or PowerPC
 architecture, or against a different version of the OCaml compiler, or if older
