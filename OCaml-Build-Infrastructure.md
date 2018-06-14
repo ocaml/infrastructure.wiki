@@ -4,7 +4,7 @@ There is a hosted machine cluster operated by OCaml Labs that runs regular healt
 
 Users can access this information through a variety of mechanisms:
 
-- the [opam-ci](OPAM-CI) CLI tool
+- the [opam-ci](Using-the-opam-ci-tool) CLI tool
 
 ## Available Machines
 
