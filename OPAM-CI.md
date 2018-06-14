@@ -1,10 +1,11 @@
 Have you submitted a new opam package after testing it on your desktop, and
 then wondered if it builds on OpenSUSE or CentOS, or on an ARM or PowerPC
 architecture, or against a different version of the OCaml compiler, or if older
-version continue to work?  But you don't have the resources to check all these
-interactions manually, especially as the opam package database now contains
-thousands of revisions of OCaml source code.  The `opam ci` plugin comes to the
-rescue!  The remainder of this page describes its [uses](#uses), how to [triage
+version continues to work after a few years of being publishes?  But you don't
+have the resources to check all these interactions manually, especially as the
+opam package database now contains thousands of revisions of OCaml source code.
+The `opam ci` plugin comes to the rescue!  The remainder of this page describes
+its [uses](#uses), how to [triage
 issues](#identifying-issues) and then [fix them](#fixing-issues).
 
 `opam-ci` provides an interface to the opam2 continuous integration cluster,
