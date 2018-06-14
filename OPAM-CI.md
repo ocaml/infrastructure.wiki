@@ -1,12 +1,11 @@
-*This page is work in progress, by @avsm*
-
 Have you submitted a new opam package after testing it on your desktop, and
 then wondered if it builds on OpenSUSE or CentOS, or on an ARM or PowerPC
 architecture, or against a different version of the OCaml compiler, or if older
 version continue to work?  But you don't have the resources to check all these
 interactions manually, especially as the opam package database now contains
 thousands of revisions of OCaml source code.  The `opam ci` plugin comes to the
-rescue!
+rescue!  The remainder of this page describes its [uses](#uses), how to [triage
+issues](#identifying-issues) and then [fix them](#fixing-issues).
 
 `opam-ci` provides an interface to the opam2 continuous integration cluster,
 which regularly rebuilds the full package repository across a variety of OCaml
@@ -37,7 +36,21 @@ opam ci status --filter=variants:rc | less -R
 opam ci logs mirage-xen
 ```
 
-See below for more detailed use cases.
+The status view shows a panel of icons that represent different
+combinations of ways to build opam packages. From left to right, these
+are:
+
+- *Compiler:* The circled numbers represent OCaml compiler versions (a circled 6 is OCaml 4.06, a circled 7 is 4.07, and so on).
+- *Distro*: The square letters indicate different OS distributions. D is Debian, F is Fedora, A is Alpine, U is Ubuntu and S is OpenSUSE.
+- *CPU Architecture*: The small circled letters represent different CPU architectures. x represents x86_64, a is arm64 and p is PowerPC64LE.
+
+Some compiler variants are also tested to track down specific problems, shown by the icons to the far right of the display. (see [below](#fix-specific-issues-around-ocaml-features) for more information on these).
+
+- *safe-string*: The ss icon is for 'safe-string' failures, which would happen in OCaml 4.06 due to the switch to immutable strings.
+- *flambda*: The fl icon is for packages that fail to compile with the flambda variant of the compiler.
+- *release-candidate*: The flag icon is for packages that fail to compile with the latest release candidate of OCaml; this is useful to figure out how much of the ecosystem works with a soon-to-be-released compiler.
+
+The colours indicate the result of the build: white indicates the package was not built due to constraints, green is a successful build, yellow indicates the build was skipped due to a dependency failure, red is a direct build failure of that package, and magenta and blue indicate package metadata errors such as a failure of the solver to find a solution or the package sources being unavailable. *(note: colors are currently mandatory but this [needs to be improved](https://github.com/ocaml/obi/issues/6))*
 
 ## Uses
 
@@ -112,13 +125,15 @@ their maintainer fields are blank:
 
     opam ci status -f orphaned | less -R
 
-## Fixing issues
+## Identifying issues
 
 Once you have identified a package that is failing, you can inspect
 the build logs to figure out how to fix the issue.
 
+
 Firstly, use `opam ci logs` to find out what's wrong.  For example, I might
 run this on the `xen-gnt-unix` package.
+
 
 ```
 $ opam ci logs xen-gnt-unix
@@ -139,6 +154,29 @@ Please refine the command to select exactly one of the following:
   opam-ci logs xen-gnt-unix.3.0.1 --compiler=4.06 --arch=amd64 --distro=opensuse-42.3
 ```
 
-In this case, there were several build failures for different build time compilation modes.
-TODO
+If just one failure is found, then the build logs are shown for that failure.
+If there is more than one failure, the output will give you a more precise
+command line to enter to select just one of the failures, as shown above.
 
+Just pick the first one, and the output shows us the abbreviated failure log,
+and some metadata such as which git revision of the [opam-repository](https://github.com/ocaml/opam-repository)
+the package was built against.
+
+    opam-ci logs xen-gnt-unix.3.0.0 --compiler=4.06 --arch=amd64 --distro=ubuntu-18.04
+    ====> xen-gnt-unix.3.0.0 4.06 Ubuntu 18.04 amd64 (exit code 31) (opam-repository 8425e617):
+    <snip>
+    ### output ###
+    # File "/home/opam/.opam/4.06/lib/io-page/META", line 1, characters 0-0:
+    # Error: Library "io-page-unix" not found.
+    # -> required by library "io-page.unix" in /home/opam/.opam/4.06/lib/io-page
+    # Hint: try: jbuilder external-lib-deps --missing -p xen-gnt-unix @install
+
+This then lets you hopefully see a path to fixing the issue.
+
+### Fixing issues
+
+The problems you find can range from a few root causes.
+
+#### Incorrect opam package constraints
+
+TODO
