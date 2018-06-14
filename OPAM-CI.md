@@ -10,7 +10,7 @@ The `opam ci` plugin comes to the rescue!  The remainder of this page describes
 its [uses](#uses), how to [triage issues](#identifying-issues) and then [fix them](#fixing-issues).
 
 <p align="center">
-  <img width="600" src="https://cdn.rawgit.com/ocaml/obi/b2968ee78a9c8ead9b608f1cde4e5017bb796139/opam-ci.svg">
+  <img width="600" src="https://cdn.rawgit.com/ocaml/obi/1a9ad12aa756771b0ea731f40995c7ca7b55c31f/opam-ci.svg">
 </p>
 
 `opam-ci` provides an interface to the opam2 continuous integration cluster,
