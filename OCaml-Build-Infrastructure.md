@@ -16,3 +16,39 @@ Users can access this information through a variety of mechanisms:
 - Cambridge Computer Laboratory:
  - TODO ppc64
  - TODO amd64
+
+### Cambridge Computer Laboratory
+
+#### Packet filter
+
+There is an edgerouter at `gw.ocamllabs.io` that acts as a router and packet filter for the internal machines.  A quick guide to using it is via an ssh terminal is:
+
+```
+$ configure
+[edit]
+# edit firewall name CL_IN4
+[edit firewall name CL_IN4]
+# show
+[edit firewall name CL_IN4]
+# set rule 20 destination address 128.232.124.213
+[edit firewall name CL_IN4]
+# set rule 20 protocol tcp
+[edit firewall name CL_IN4]
+# set rule 20 destination port 80,443,8100
+[edit firewall name CL_IN4]
+# set rule 20 action accept
+[edit firewall name CL_IN4]
+# set rule 20 description ci.ocamllabs.io
+[edit firewall name CL_IN4]
+# show
+<examine diff>
+[edit firewall name CL_IN4]
+# commit
+[edit firewall name CL_IN4]
+# save
+Saving configuration to '/config/config.boot'...
+Done
+[edit]
+# exit
+```
+
