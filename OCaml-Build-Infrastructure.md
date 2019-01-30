@@ -14,6 +14,7 @@ Users can access this information through a variety of mechanisms:
  - TODO arm64
  - TODO amd64
 - Cambridge Computer Laboratory:
+ - clete: gitlab-runner (amd64, docker/shell)
  - TODO ppc64
  - TODO amd64
 
