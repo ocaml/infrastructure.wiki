@@ -18,6 +18,8 @@ Users can access this information through a variety of mechanisms:
  - eumache: hub.ocamllabs.io (@jonludlam)
  - hipp: check.ocamllabs.io (kate)
  - navajo: drone.ocamllabs.io (CI)
+ - caelum-512 - xen-1
+ - caelum-512 - bench.ocamllabs.io
  - hopi: vmware (@dra27)
  - TODO ppc64
  - TODO amd64
