@@ -15,12 +15,8 @@ Users can access this information through a variety of mechanisms:
  - TODO amd64
 - Cambridge Computer Laboratory:
  - clete: gitlab-runner (amd64, docker/shell)
- - eumache: hub.ocamllabs.io (@jonludlam)
- - hipp: check.ocamllabs.io (kate)
- - navajo: drone.ocamllabs.io (CI)
- - caelum-512 - xen-1
- - caelum-512 - bench.ocamllabs.io
- - hopi: vmware (@dra27)
+ - hipp: check.ocamllabs.io
+ - eumache: hub.ocamllabs.io
  - TODO ppc64
  - TODO amd64
 
