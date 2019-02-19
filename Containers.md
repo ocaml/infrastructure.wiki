@@ -79,7 +79,7 @@ There are also tags available to select other Linux distributions, which is usef
 
 Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
-| Alpine 3.8 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
+| Alpine 3.9 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
 | CentOS 7 | `centos` | amd64 | `docker run ocaml/opam2:centos`
 | Debian Stable | `debian-stable` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-stable`
 | OracleLinux 7 | `oraclelinux` | amd64 | `docker run ocaml/opam2:oraclelinux`
@@ -93,8 +93,8 @@ The tags above are for the latest version of the distribution, and are upgraded 
 
 Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
-| Alpine 3.7 | `alpine-3.7` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.7`
 | Alpine 3.8 | `alpine-3.8` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.8`
+| Alpine 3.9 | `alpine-3.9` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.9`
 | CentOS 7 | `centos-7` | amd64 | `docker run ocaml/opam2:centos-7`
 | Debian 9 (Stretch) | `debian-9` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-9`
 | Debian 8 (Jessie) | `debian-8` | amd64 | `docker run ocaml/opam2:debian-8`
