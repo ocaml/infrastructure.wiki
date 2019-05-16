@@ -17,6 +17,7 @@ Users can access this information through a variety of mechanisms:
  - clete: gitlab-runner (amd64, docker/shell)
  - hipp: check.ocamllabs.io
  - eumache: hub.ocamllabs.io
+ - hopi: dra27 and windows
  - TODO ppc64
  - TODO amd64
 
