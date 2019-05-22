@@ -14,9 +14,23 @@ Users can access this information through a variety of mechanisms:
  * TODO arm64
  * TODO amd64
 - Cambridge Computer Laboratory:
+ * aello: 
+ * bremusa:
  * clete: gitlab-runner (amd64, docker/shell)
- * hipp: check.ocamllabs.io
  * eumache: hub.ocamllabs.io (jonludlam)
+ * hipp: check.ocamllabs.io
+ * laodoke:
+ * phoebe:
+ * toxis: ci.ocamllabs.io
+ * grumpy:
+ * dopey:
+ * roo: (slow i/o. 48 core)
+ * tigger: (slow i/o. 48 core)
+ * uriel:
+ * gabriel:
+ * michael:
+ * raphael:
+ * simba:
  * hopi: dra27 and windows
  * cree: jupyter.ocamllabs.io (jonludlam)
  * apache/comanche: broken, no root disks in autoinstaller?
