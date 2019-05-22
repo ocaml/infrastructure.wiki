@@ -15,7 +15,7 @@ Users can access this information through a variety of mechanisms:
  * TODO amd64
 - Cambridge Computer Laboratory:
  * aello: 
- * bremusa:
+ * bremusa: benchmarking (tom kelly/sadiq)
  * clete: gitlab-runner (amd64, docker/shell)
  * eumache: hub.ocamllabs.io (jonludlam)
  * hipp: check.ocamllabs.io
