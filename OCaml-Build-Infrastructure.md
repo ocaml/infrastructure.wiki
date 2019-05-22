@@ -9,19 +9,19 @@ Users can access this information through a variety of mechanisms:
 ## Available Machines
 
 - Rackspace:
- - TODO amd64
+ * TODO amd64
 - Packet.net:
- - TODO arm64
- - TODO amd64
+ * TODO arm64
+ * TODO amd64
 - Cambridge Computer Laboratory:
- - clete: gitlab-runner (amd64, docker/shell)
- - hipp: check.ocamllabs.io
- - eumache: hub.ocamllabs.io (jonludlam)
- - hopi: dra27 and windows
- - cree: jupyter.ocamllabs.io (jonludlam)
- 
- - TODO ppc64
- - TODO amd64
+ * clete: gitlab-runner (amd64, docker/shell)
+ * hipp: check.ocamllabs.io
+ * eumache: hub.ocamllabs.io (jonludlam)
+ * hopi: dra27 and windows
+ * cree: jupyter.ocamllabs.io (jonludlam)
+ * apache/comanche: broken, no root disks in autoinstaller?
+- TODO ppc64
+- TODO arm64
 
 ### Cambridge Computer Laboratory
 
