@@ -16,8 +16,10 @@ Users can access this information through a variety of mechanisms:
 - Cambridge Computer Laboratory:
  - clete: gitlab-runner (amd64, docker/shell)
  - hipp: check.ocamllabs.io
- - eumache: hub.ocamllabs.io
+ - eumache: hub.ocamllabs.io (jonludlam)
  - hopi: dra27 and windows
+ - cree: jupyter.ocamllabs.io (jonludlam)
+ 
  - TODO ppc64
  - TODO amd64
 
