@@ -33,7 +33,8 @@ Users can access this information through a variety of mechanisms:
  * simba:
  * hopi: dra27 and windows
  * cree: jupyter.ocamllabs.io (jonludlam)
- * apache/comanche: broken, no root disks in autoinstaller?
+ * comanche: @samoht for irmin
+ * apache: fixed, unused
 - TODO ppc64
 - TODO arm64
 
