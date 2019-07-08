@@ -26,7 +26,7 @@ There are a number of different variants available that are regularly rebuilt on
 Using The Defaults
 ==================
 
-The `ocaml/opam2` Docker remote has a default `latest` tag that provides the Debian Stable Linux distribution with the latest release of the OCaml compiler (4.07.1).
+The `ocaml/opam2` Docker remote has a default `latest` tag that provides the Debian Stable Linux distribution with the latest release of the OCaml compiler (4.08.0).
 The [opam-depext](https://github.com/ocaml/opam-depext) plugin can be used to install external system libraries in a distro-portable way.
 
 The default user is `opam` in the `/home/opam` directory, with a copy of the [opam-repository](https://github.com/ocaml/opam-repository)
@@ -79,13 +79,13 @@ There are also tags available to select other Linux distributions, which is usef
 
 Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
-| Alpine 3.9 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
+| Alpine 3.10 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
 | CentOS 7 | `centos` | amd64 | `docker run ocaml/opam2:centos`
 | Debian Stable | `debian-stable` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-stable`
 | OracleLinux 7 | `oraclelinux` | amd64 | `docker run ocaml/opam2:oraclelinux`
-| OpenSUSE 15.0 (Leap) | `opensuse` | amd64 | `docker run ocaml/opam2:opensuse`
-| Fedora 29 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
-| Ubuntu 18.10 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
+| OpenSUSE 15.1 (Leap) | `opensuse` | amd64 | `docker run ocaml/opam2:opensuse`
+| Fedora 30 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
+| Ubuntu 19_04 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
 | Ubuntu 18.04 | `ubuntu-lts` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-lts`
 
 The tags above are for the latest version of the distribution, and are upgraded to the latest upstream stable releases.  You can also select a specific version number in the tag name to obtain a particular OS release.  However, these will eventually time out once they are out of their support window, so try to use the version-free aliases described earlier unless you really know that you want a specific release.  When a specific release does time out, the container will be replaced by one that always displays an error message requesting you to upgrade your CI script.
@@ -93,23 +93,20 @@ The tags above are for the latest version of the distribution, and are upgraded 
 
 Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
-| Alpine 3.8 | `alpine-3.8` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.8`
 | Alpine 3.9 | `alpine-3.9` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.9`
+| Alpine 3.10 | `alpine-3.10` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.10`
 | CentOS 7 | `centos-7` | amd64 | `docker run ocaml/opam2:centos-7`
+| Debian 9 (Buster) | `debian-10` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-10`
 | Debian 9 (Stretch) | `debian-9` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-9`
 | Debian 8 (Jessie) | `debian-8` | amd64 | `docker run ocaml/opam2:debian-8`
 | Debian Testing | `debian-testing` | amd64 | `docker run ocaml/opam2:debian-testing`
 | Debian Unstable | `debian-unstable` | amd64 | `docker run ocaml/opam2:debian-unstable`
-| Fedora 27 | `fedora-27` | amd64 | `docker run ocaml/opam2:fedora-27`
-| Fedora 28 | `fedora-28` | amd64 | `docker run ocaml/opam2:fedora-28`
-| Fedora 29 | `fedora-29` | amd64 | `docker run ocaml/opam2:fedora-29`
+| Fedora 30 | `fedora-30` | amd64 | `docker run ocaml/opam2:fedora-30`
 | OracleLinux 7 | `oraclelinux-7` | amd64 | `docker run ocaml/opam2:oraclelinux-7`
-| OpenSUSE 42.3 | `opensuse-42.3` | amd64 | `docker run ocaml/opam2:opensuse-42.3`
-| OpenSUSE 15.0 (Leap) | `opensuse-15.0` | amd64 | `docker run ocaml/opam2:opensuse-15.0`
-| Ubuntu 14.04 | `ubuntu-14.04` | amd64 | `docker run ocaml/opam2:ubuntu-14.04`
+| OpenSUSE 15.1 (Leap) | `opensuse-15.1` | amd64 | `docker run ocaml/opam2:opensuse-15.1`
 | Ubuntu 16.04 | `ubuntu-16.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-16.04`
 | Ubuntu 18.04 | `ubuntu-18.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-18.04`
-| Ubuntu 18.10 | `ubuntu-18.10` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-18.10`
+| Ubuntu 19_04 | `ubuntu-19.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-19.04`
 
 
 Multi-architecture Containers
@@ -122,7 +119,7 @@ Using the multiarch images is simple, as the correct one will be selected depend
 Development Versions of the Compiler
 ====================================
 
-You can also access development versions of the OCaml compiler (currently 4.08.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  You can reference it via the version `v4.08` tag as with other compilers, but please do bear in mind that this is a development version and so subject to more breakage than a stable release.
+You can also access development versions of the OCaml compiler (currently 4.09.0 4.10.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  You can reference it via the version `v4.08` tag as with other compilers, but please do bear in mind that this is a development version and so subject to more breakage than a stable release.
 
 ```
 $ docker run -it ocaml/opam2:v4.08 switch
@@ -154,5 +151,3 @@ Questions and Feedback
 We are constantly improving and maintaining this infrastructure, so please get in touch with Anil Madhavapeddy `<anil@recoil.org>` if you have any questions or requests for improvement.  Note that until opam 2.0 is released, this infrastructure is considered to be in a beta stage and subject to change.
 
 This is all possible thanks to generous infrastructure contributions from [Packet.net](https://www.packet.net), [IBM](http://ibm.com), [Azure](https://azure.microsoft.com/en-gb/) and [Rackspace](http://rackspace.com), as well as a dedicated machine cluster funded by [Jane Street](http://janestreet.com).  The Docker Hub also provides a huge amount of storage space for our containers.  We use hundreds of build agents running on [GitLab](http://gitlab.com) in order to regularly generate the large volume of updates that this infrastructure needs, including the multiarch builds.
-
-  
