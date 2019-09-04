@@ -96,7 +96,7 @@ Distribution | Tag | Architectures | Command
 | Alpine 3.9 | `alpine-3.9` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.9`
 | Alpine 3.10 | `alpine-3.10` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.10`
 | CentOS 7 | `centos-7` | amd64 | `docker run ocaml/opam2:centos-7`
-| Debian 9 (Buster) | `debian-10` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-10`
+| Debian 10 (Buster) | `debian-10` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-10`
 | Debian 9 (Stretch) | `debian-9` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-9`
 | Debian 8 (Jessie) | `debian-8` | amd64 | `docker run ocaml/opam2:debian-8`
 | Debian Testing | `debian-testing` | amd64 | `docker run ocaml/opam2:debian-testing`
