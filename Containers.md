@@ -26,7 +26,7 @@ There are a number of different variants available that are regularly rebuilt on
 Using The Defaults
 ==================
 
-The `ocaml/opam2` Docker remote has a default `latest` tag that provides the Debian Stable Linux distribution with the latest release of the OCaml compiler (4.08.0).
+The `ocaml/opam2` Docker remote has a default `latest` tag that provides the Debian Stable Linux distribution with the latest release of the OCaml compiler (4.09.0).
 The [opam-depext](https://github.com/ocaml/opam-depext) plugin can be used to install external system libraries in a distro-portable way.
 
 The default user is `opam` in the `/home/opam` directory, with a copy of the [opam-repository](https://github.com/ocaml/opam-repository)
@@ -44,12 +44,15 @@ For example:
 
 ```
 $ docker run ocaml/opam2 opam switch
-    switch  compiler                    description
+#   switch  compiler                    description
     4.02    ocaml-base-compiler.4.02.3  4.02
     4.03    ocaml-base-compiler.4.03.0  4.03
     4.04    ocaml-base-compiler.4.04.2  4.04
     4.05    ocaml-base-compiler.4.05.0  4.05
-->  4.06    ocaml-base-compiler.4.06.1  4.06
+    4.06    ocaml-base-compiler.4.06.1  4.06
+    4.07    ocaml-base-compiler.4.07.1  4.07
+    4.08    ocaml-base-compiler.4.08.1  4.08
+->  4.09    ocaml-base-compiler.4.09.0  4.09
 ```
 
 Note that the name of the switch drops the minor patch release (e.g. `4.06` _vs_ `4.06.1`), since you should always be using the latest patch revision of the compiler.
@@ -119,10 +122,10 @@ Using the multiarch images is simple, as the correct one will be selected depend
 Development Versions of the Compiler
 ====================================
 
-You can also access development versions of the OCaml compiler (currently 4.09.0 4.10.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  You can reference it via the version `v4.08` tag as with other compilers, but please do bear in mind that this is a development version and so subject to more breakage than a stable release.
+You can also access development versions of the OCaml compiler (currently 4.09.0 4.10.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  You can reference it via the version `4.08` tag as with other compilers, but please do bear in mind that this is a development version and so subject to more breakage than a stable release.
 
 ```
-$ docker run -it ocaml/opam2:v4.08 switch
+$ docker run -it ocaml/opam2:4.08 switch
     switch              compiler                             description
 ->  4.08                ocaml-variants.4.08.0+trunk          4.08
     4.08+trunk+afl      ocaml-variants.4.08.0+trunk+afl      4.08+trunk+afl
