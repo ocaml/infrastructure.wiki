@@ -35,6 +35,7 @@ Users can access this information through a variety of mechanisms:
  * cree: jupyter.ocamllabs.io (jonludlam)
  * comanche: @samoht for irmin
  * apache: fixed, unused
+ * winter: tom kelly for benchmarking
 - TODO ppc64
 - TODO arm64
 
