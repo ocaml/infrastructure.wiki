@@ -19,8 +19,8 @@ Users can access this information through a variety of mechanisms:
  * clete: gitlab-runner (amd64, docker/shell)
  * eumache: hub.ocamllabs.io (jonludlam)
  * hipp: check.ocamllabs.io
- * laodoke:
- * phoebe:
+ * laodoke: ocaml-ci (talex5/craigfe)
+ * phoebe: ocaml-ci (talex5/craigfe)
  * toxis: ci.ocamllabs.io
  * grumpy:
  * dopey:
