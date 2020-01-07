@@ -36,6 +36,7 @@ Users can access this information through a variety of mechanisms:
  * comanche: @samoht for irmin
  * apache: fixed, unused
  * summer: developer dev machine (linux) with lots of accounts
+ * autumn: magnus for irmin benchmarking
  * winter: tom kelly for benchmarking
 - TODO ppc64
 - TODO arm64
