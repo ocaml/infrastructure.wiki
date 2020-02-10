@@ -14,3 +14,6 @@ This page documents the infrastructure requirements of the OCaml open-source too
     - Web front-end and OCurrent scheduler. (`toxis`, but could/should be a separate, smaller machine)
     - Build fleet (`toxis`, `laodoke`, `phoebe`)
   - Staging. A similar environment to production, but with a smaller build fleet (e.g. web front-end, scheduler, debian build machine). (**TODO**)
+
+- ocaml-cb
+  - Currently one dedicated machine that runs both as ocurrent orchestrator and benchmark machine (`autumn`). In the future we have to move the scheduler/web frontend to a separate machine to not interfere with the benchmarks. This machine can be shared.
