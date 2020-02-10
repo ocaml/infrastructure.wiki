@@ -17,3 +17,13 @@ This page documents the infrastructure requirements of the OCaml open-source too
 
 - ocaml-cb
   - Currently one dedicated machine that runs both as ocurrent orchestrator and benchmark machine (`autumn`). In the future we have to move the scheduler/web frontend to a separate machine to not interfere with the benchmarks. This machine can be shared.
+
+- [`opam-health-check`](https://github.com/kit-ty-kate/opam-health-check).
+  - Production. A beefy server hosting frontend/build server for [check.ocamllabs.io](http://check.ocamllabs.io) (`hipp`)
+  - Testing. A server half (or even a quarter) the size of the production server would be enough to test several improvements such as new versions of opam-health-check, new opam solver, opam optimizations, new releases of the compiler, custom tests for opam-repository PRs (sometimes the CI environment is not enough and requires custom tests such as for revdeps, or custom dependencies/distributions) (**TODO**)
+
+- [`opam-ci`](https://github.com/kit-ty-kate/ocaml-ci/tree/opam-ci).
+  - Web front-end and OCurrent scheduler. This would be at first a testing server. A normal size server would be enough, no need for crazy specs if the build fleet of ocaml-ci (see above) is accessible. If not, its size would be to be discussed, possibly a normal size for testing and taking what currently drives ci.ocaml.org instead. (**TODO**)
+
+- [`mirage-ci (opam-repository CI)`](https://github.com/avsm/mirage-ci/).
+  - Production. A big server hosting frontend/build server for [ci.ocaml.org](https://ci.ocaml.org) (`pima`)
