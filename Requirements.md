@@ -7,13 +7,13 @@ This page documents the infrastructure requirements of the OCaml open-source too
   - AMD64 builder (`amd64`)
   - ARM32 builder (`arm32-1`, `arm32-2`)
   - PPC64 builder (`ppc64`)
-  - [Nix](https://github.com/NixOS/docker) builder (**TODO**)
+  - [Nix](https://github.com/NixOS/docker) builder (**UNALLOCATED**)
 
 - [`ocaml-ci`](https://github.com/ocurrent/ocaml-ci).
   - Production.
     - Web front-end and OCurrent scheduler. (`toxis`, but could/should be a separate, smaller machine)
     - Build fleet (`toxis`, `laodoke`, `phoebe`)
-  - Staging. A similar environment to production, but with a smaller build fleet (e.g. web front-end, scheduler, debian build machine). (**TODO**)
+  - Staging. A similar environment to production, but with a smaller build fleet (e.g. web front-end, scheduler, debian build machine). (**UNALLOCATED**)
 
 - ocaml-cb
   - Existing: `autumn`. Benchmark machine. Runs with isolated CPU cores for the benchmarks so needs to be baremetal and dedicated.
@@ -25,10 +25,10 @@ This page documents the infrastructure requirements of the OCaml open-source too
 
 - [`opam-health-check`](https://github.com/kit-ty-kate/opam-health-check).
   - Production. A beefy server hosting frontend/build server for [check.ocamllabs.io](http://check.ocamllabs.io) (`hipp`)
-  - Testing. A server half (or even a quarter) the size of the production server would be enough to test several improvements such as new versions of opam-health-check, new opam solver, opam optimizations, new releases of the compiler, custom tests for opam-repository PRs (sometimes the CI environment is not enough and requires custom tests such as for revdeps, or custom dependencies/distributions) (**TODO**)
+  - Testing. A server half (or even a quarter) the size of the production server would be enough to test several improvements such as new versions of opam-health-check, new opam solver, opam optimizations, new releases of the compiler, custom tests for opam-repository PRs (sometimes the CI environment is not enough and requires custom tests such as for revdeps, or custom dependencies/distributions) (**UNALLOCATED**)
 
 - [`opam-ci`](https://github.com/kit-ty-kate/ocaml-ci/tree/opam-ci).
-  - Web front-end and OCurrent scheduler. This would be at first a testing server. A normal size server would be enough, no need for crazy specs if the build fleet of ocaml-ci (see above) is accessible. If not, its size would be to be discussed, possibly a normal size for testing and taking what currently drives ci.ocaml.org instead. (**TODO**)
+  - Web front-end and OCurrent scheduler. This would be at first a testing server. A normal size server would be enough, no need for crazy specs if the build fleet of ocaml-ci (see above) is accessible. If not, its size would be to be discussed, possibly a normal size for testing and taking what currently drives ci.ocaml.org instead. (**UNALLOCATED**)
 
 - [`mirage-ci (opam-repository CI)`](https://github.com/avsm/mirage-ci/).
   - Production. A big server hosting frontend/build server for [ci.ocaml.org](https://ci.ocaml.org) (`pima`)
