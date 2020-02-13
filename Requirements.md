@@ -17,11 +17,11 @@ This page documents the infrastructure requirements of the OCaml open-source too
 
 - ocaml-cb
   - Existing: `autumn`. Benchmark machine. Runs with isolated CPU cores for the benchmarks so needs to be baremetal and dedicated.
-  - **UNALLOCATED**: An extra machine (can be a VM, shared) that runs the ocurrent orchestrator to trigger the benchmarks and host the web frontend
+  - **UNALLOCATED**: An extra machine (can be a VM, shared) that runs the ocurrent orchestrator to trigger the benchmarks and host the web frontend. _Suggested minimal setup_: 2 cores, 8gb ram, 500mb disk, ubuntu 18.04
 
 - www-deployment pipeline
   - Existing: none?
-  - **UNALLOCATED**: A server that can host KVM unikernels, ideally with multiple IPv4/IPv6 addresses for automatic deployment from an ocurrent pipeline. If we can't get extra IPs an alternative could be do deploy the http instances behind an nginx frontend (or unikernel).
+  - **UNALLOCATED**: A server that can host KVM unikernels, ideally with multiple IPv4/IPv6 addresses for automatic deployment from an ocurrent pipeline. If we can't get extra IPs an alternative could be do deploy the http instances behind an nginx frontend (or unikernel). _Suggested minimal setup_: bare metal, 4 cores, 16gb ram, 1tb disk, ubuntu 18.04
 
 - [`opam-health-check`](https://github.com/kit-ty-kate/opam-health-check).
   - Production. A beefy server hosting frontend/build server for [check.ocamllabs.io](http://check.ocamllabs.io) (`hipp`)
