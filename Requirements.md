@@ -16,7 +16,12 @@ This page documents the infrastructure requirements of the OCaml open-source too
   - Staging. A similar environment to production, but with a smaller build fleet (e.g. web front-end, scheduler, debian build machine). (**TODO**)
 
 - ocaml-cb
-  - Currently one dedicated machine that runs both as ocurrent orchestrator and benchmark machine (`autumn`). In the future we have to move the scheduler/web frontend to a separate machine to not interfere with the benchmarks. This machine can be shared.
+  - Existing: `autumn`. Benchmark machine. Runs with isolated CPU cores for the benchmarks so needs to be baremetal and dedicated.
+  - Needed: An extra machine (can be a VM, shared) that runs the ocurrent orchestrator to trigger the benchmarks and host the web frontend
+
+- www-deployment pipeline
+  - Existing: none?
+  - Needed: A server that can host KVM unikernels, ideally with multiple IPv4/IPv6 addresses for automatic deployment from an ocurrent pipeline. If we can't get extra IPs an alternative could be do deploy the http instances behind an nginx frontend (or unikernel).
 
 - [`opam-health-check`](https://github.com/kit-ty-kate/opam-health-check).
   - Production. A beefy server hosting frontend/build server for [check.ocamllabs.io](http://check.ocamllabs.io) (`hipp`)
