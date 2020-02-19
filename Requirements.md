@@ -7,7 +7,6 @@ This page documents the infrastructure requirements of the OCaml open-source too
   - AMD64 builder (`amd64`)
   - ARM32 builder (`arm32-1`, `arm32-2`)
   - PPC64 builder (`ppc64`)
-  - [Nix](https://github.com/NixOS/docker) builder (**UNALLOCATED**)
 
 - [`ocaml-ci`](https://github.com/ocurrent/ocaml-ci).
   - Production.
