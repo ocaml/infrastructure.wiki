@@ -45,6 +45,9 @@ This page documents the infrastructure requirements of the OCaml open-source too
 - [`winter`]
    - Currently staging up-to-date sandmark benchmarks http://winter.ocamllabs.io/ but you need to tunnel to it to see them. 
 
+- [NEEDED]
+   - a 20+ core machine for continuous running of the parallel benchmark suite in sandmark
+
 ## Multicore development
 - [`bremusa`/`128.232.80.167`]
    - General purpose development benchmarking when needing 20+ cores
