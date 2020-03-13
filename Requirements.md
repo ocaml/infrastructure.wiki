@@ -31,3 +31,23 @@ This page documents the infrastructure requirements of the OCaml open-source too
 
 - [`mirage-ci (opam-repository CI)`](https://github.com/avsm/mirage-ci/).
   - Production. A big server hosting frontend/build server for [ci.ocaml.org](https://ci.ocaml.org) (`pima`)
+
+
+## Continuous Benchmarking
+- [`bench`/`caelum-513`](http://bench.ocamllabs.io/)
+   - Public facing operf-micro benchmarks http://bench.ocamllabs.io/
+ 
+- [`bench2`/`caelum-614`](http://bench2.ocamllabs.io/) 
+   - Public facing sandmark benchmarks http://bench2.ocamllabs.io/
+   - OCaml custom branch sandmark benchmarks http://bench2.ocamllabs.io:8083/
+   - F* benchmarks http://bench2.ocamllabs.io:8070/
+
+- [`winter`]
+   - Currently staging up-to-date sandmark benchmarks http://winter.ocamllabs.io/ but you need to tunnel to it to see them. 
+
+## Multicore development
+- [`bremusa`/`128.232.80.167`]
+   - General purpose development benchmarking when needing 20+ cores
+   - General purpose multicore testing (and particularly repeated testcase running to find bugs and refine to a small testcase)
+   - General purpose multicore development (particularly build and run testsuite prior to pushing PR branches)
+
