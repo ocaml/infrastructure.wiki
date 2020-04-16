@@ -26,7 +26,7 @@ There are a number of different variants available that are regularly rebuilt on
 Using The Defaults
 ==================
 
-The `ocaml/opam2` Docker remote has a default `latest` tag that provides the Debian Stable Linux distribution with the latest release of the OCaml compiler (4.09.0).
+The `ocaml/opam2` Docker remote has a default `latest` tag that provides the Debian Stable Linux distribution with the latest release of the OCaml compiler (4.10.0).
 The [opam-depext](https://github.com/ocaml/opam-depext) plugin can be used to install external system libraries in a distro-portable way.
 
 The default user is `opam` in the `/home/opam` directory, with a copy of the [opam-repository](https://github.com/ocaml/opam-repository)
@@ -44,15 +44,12 @@ For example:
 
 ```
 $ docker run ocaml/opam2 opam switch
-#   switch  compiler                    description
+    switch  compiler                    description
     4.02    ocaml-base-compiler.4.02.3  4.02
     4.03    ocaml-base-compiler.4.03.0  4.03
     4.04    ocaml-base-compiler.4.04.2  4.04
     4.05    ocaml-base-compiler.4.05.0  4.05
-    4.06    ocaml-base-compiler.4.06.1  4.06
-    4.07    ocaml-base-compiler.4.07.1  4.07
-    4.08    ocaml-base-compiler.4.08.1  4.08
-->  4.09    ocaml-base-compiler.4.09.0  4.09
+->  4.06    ocaml-base-compiler.4.06.1  4.06
 ```
 
 Note that the name of the switch drops the minor patch release (e.g. `4.06` _vs_ `4.06.1`), since you should always be using the latest patch revision of the compiler.
@@ -82,13 +79,13 @@ There are also tags available to select other Linux distributions, which is usef
 
 Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
-| Alpine 3.10 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
+| Alpine 3.11 | `alpine` | amd64 arm64 | `docker run ocaml/opam2:alpine`
 | CentOS 7 | `centos` | amd64 | `docker run ocaml/opam2:centos`
 | Debian Stable | `debian-stable` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-stable`
 | OracleLinux 7 | `oraclelinux` | amd64 | `docker run ocaml/opam2:oraclelinux`
 | OpenSUSE 15.1 (Leap) | `opensuse` | amd64 | `docker run ocaml/opam2:opensuse`
-| Fedora 30 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
-| Ubuntu 19_04 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
+| Fedora 31 | `fedora` | amd64 | `docker run ocaml/opam2:fedora`
+| Ubuntu 19.10 | `ubuntu` | amd64 arm64 | `docker run ocaml/opam2:ubuntu`
 | Ubuntu 18.04 | `ubuntu-lts` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-lts`
 
 The tags above are for the latest version of the distribution, and are upgraded to the latest upstream stable releases.  You can also select a specific version number in the tag name to obtain a particular OS release.  However, these will eventually time out once they are out of their support window, so try to use the version-free aliases described earlier unless you really know that you want a specific release.  When a specific release does time out, the container will be replaced by one that always displays an error message requesting you to upgrade your CI script.
@@ -96,20 +93,22 @@ The tags above are for the latest version of the distribution, and are upgraded 
 
 Distribution | Tag | Architectures | Command
 ------------ | --- | ------------- | -------
-| Alpine 3.9 | `alpine-3.9` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.9`
 | Alpine 3.10 | `alpine-3.10` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.10`
+| Alpine 3.11 | `alpine-3.11` | amd64 arm64 | `docker run ocaml/opam2:alpine-3.11`
 | CentOS 7 | `centos-7` | amd64 | `docker run ocaml/opam2:centos-7`
+| CentOS 8 | `centos-8` | amd64 | `docker run ocaml/opam2:centos-8`
 | Debian 10 (Buster) | `debian-10` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-10`
 | Debian 9 (Stretch) | `debian-9` | amd64 arm64 ppc64le arm32v7 | `docker run ocaml/opam2:debian-9`
 | Debian 8 (Jessie) | `debian-8` | amd64 | `docker run ocaml/opam2:debian-8`
 | Debian Testing | `debian-testing` | amd64 | `docker run ocaml/opam2:debian-testing`
 | Debian Unstable | `debian-unstable` | amd64 | `docker run ocaml/opam2:debian-unstable`
-| Fedora 30 | `fedora-30` | amd64 | `docker run ocaml/opam2:fedora-30`
+| Fedora 31 | `fedora-31` | amd64 | `docker run ocaml/opam2:fedora-31`
 | OracleLinux 7 | `oraclelinux-7` | amd64 | `docker run ocaml/opam2:oraclelinux-7`
 | OpenSUSE 15.1 (Leap) | `opensuse-15.1` | amd64 | `docker run ocaml/opam2:opensuse-15.1`
 | Ubuntu 16.04 | `ubuntu-16.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-16.04`
 | Ubuntu 18.04 | `ubuntu-18.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-18.04`
-| Ubuntu 19_04 | `ubuntu-19.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-19.04`
+| Ubuntu 19.10 | `ubuntu-19.10` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-19.10`
+| Ubuntu 20.04 | `ubuntu-20.04` | amd64 arm64 | `docker run ocaml/opam2:ubuntu-20.04`
 
 
 Multi-architecture Containers
@@ -122,10 +121,10 @@ Using the multiarch images is simple, as the correct one will be selected depend
 Development Versions of the Compiler
 ====================================
 
-You can also access development versions of the OCaml compiler (currently 4.09.0 4.10.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  You can reference it via the version `4.08` tag as with other compilers, but please do bear in mind that this is a development version and so subject to more breakage than a stable release.
+You can also access development versions of the OCaml compiler (currently 4.11.0) that have not yet been released.  These are rebuilt around once a day, so you may lag a few commits behind the main master branch.  You can reference it via the version `v4.08` tag as with other compilers, but please do bear in mind that this is a development version and so subject to more breakage than a stable release.
 
 ```
-$ docker run -it ocaml/opam2:4.08 switch
+$ docker run -it ocaml/opam2:v4.08 switch
     switch              compiler                             description
 ->  4.08                ocaml-variants.4.08.0+trunk          4.08
     4.08+trunk+afl      ocaml-variants.4.08.0+trunk+afl      4.08+trunk+afl
