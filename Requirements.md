@@ -44,9 +44,13 @@ This page documents the infrastructure requirements of the OCaml open-source too
 
 - [`winter`]
    - Currently staging up-to-date sandmark benchmarks http://winter.ocamllabs.io/ but you need to tunnel to it to see them. 
+   - OCaml custom branch sandmark benchmarks running on port 8083
+   - JupyterLab setup to test benchmark comparison notebooks
+   - TODO: Migrate F* benchmarks from bench2
 
 - [NEEDED]
-   - a 20+ core machine for continuous running of the parallel benchmark suite in sandmark
+   - A 20+ core machine for continuous running of the parallel benchmark suite in sandmark
+   - A machine to run sequential and parallel Jupyter notebook benchmark comparisons as nightly builds (cannot overload winter!)
 
 ## Multicore development
 - [`bremusa`/`128.232.80.167`]
