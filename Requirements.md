@@ -1,7 +1,6 @@
 This page documents the infrastructure requirements of the OCaml open-source tooling, in an effort to ease [allocation](https://github.com/ocaml/infrastructure/wiki/OCaml-Build-Infrastructure) of the available resources.
 
 ## Continuous Integration
-
 - [`docker-base-images`](https://github.com/ocurrent/docker-base-images).
   - OCurrent orchestrator (`toxis`)
   - AMD64 builder (`amd64`)
