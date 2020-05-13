@@ -59,7 +59,7 @@ This page documents the infrastructure requirements of the OCaml open-source too
    - General purpose multicore testing (and particularly repeated testcase running to find bugs and refine to a small testcase)
    - General purpose multicore development (particularly build and run testsuite prior to pushing PR branches)
 
-## OCaml development\
+## OCaml development
 
 - [`spring`/`128.232.124.188`]
   - Sandmark instance for OCaml GC development. 
