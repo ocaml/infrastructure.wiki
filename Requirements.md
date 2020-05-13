@@ -10,7 +10,7 @@ This page documents the infrastructure requirements of the OCaml open-source too
 - [`ocaml-ci`](https://github.com/ocurrent/ocaml-ci).
   - Production.
     - Web front-end and OCurrent scheduler. (`toxis`, but could/should be a separate, smaller machine)
-    - Build fleet (`toxis`, `laodoke`, `phoebe`)
+    - Build fleet (`toxis`, `laodoke`, `phoebe`, `m1-a` - see https://github.com/ocurrent/ocaml-ci/blob/master/service/conf.ml#L26)
   - Staging. A similar environment to production, but with a smaller build fleet (e.g. web front-end, scheduler, debian build machine). (**UNALLOCATED**)
 
 - ocaml-cb
