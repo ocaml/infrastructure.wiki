@@ -38,6 +38,7 @@ Users can access this information through a variety of mechanisms:
  * summer: developer dev machine (linux) with lots of accounts
  * autumn: magnus for irmin benchmarking
  * winter: tom kelly for benchmarking
+ * spring : shakthi/damien for OCaml GC sandmark
 - TODO ppc64
 - TODO arm64
 
