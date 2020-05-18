@@ -9,36 +9,36 @@ Users can access this information through a variety of mechanisms:
 ## Available Machines
 
 - Rackspace:
- * TODO amd64
+  * TODO amd64
 - Packet.net:
- * TODO arm64
- * TODO amd64
+  * TODO arm64
+  * TODO amd64
 - Cambridge Computer Laboratory:
- * aello: 
- * bremusa: benchmarking (tom kelly/sadiq)
- * clete: gitlab-runner (amd64, docker/shell)
- * eumache: hub.ocamllabs.io (jonludlam)
- * hipp: check.ocamllabs.io
- * laodoke: ocaml-ci (talex5/craigfe)
- * phoebe: ocaml-ci (talex5/craigfe)
- * toxis: ci.ocamllabs.io
- * grumpy:
- * dopey:
- * roo: (slow i/o. 48 core)
- * tigger: (slow i/o. 48 core)
- * uriel:
- * gabriel:
- * michael:
- * raphael:
- * simba:
- * hopi: dra27 and windows
- * cree: jupyter.ocamllabs.io (jonludlam)
- * comanche: @samoht for irmin
- * apache: fixed, unused
- * summer: developer dev machine (linux) with lots of accounts
- * autumn: magnus for irmin benchmarking
- * winter: shakthi/tom kelly for benchmarking
- * spring : shakthi/damien for OCaml GC sandmark
+  * aello: 
+  * bremusa: benchmarking (tom kelly/sadiq)
+  * clete: gitlab-runner (amd64, docker/shell)
+  * eumache: hub.ocamllabs.io (jonludlam)
+  * hipp: check.ocamllabs.io
+  * laodoke: ocaml-ci (talex5/craigfe)
+  * phoebe: ocaml-ci (talex5/craigfe)
+  * toxis: ci.ocamllabs.io
+  * grumpy:
+  * dopey:
+  * roo: (slow i/o. 48 core)
+  * tigger: (slow i/o. 48 core)
+  * uriel:
+  * gabriel:
+  * michael:
+  * raphael:
+  * simba:
+  * hopi: dra27 and windows
+  * cree: jupyter.ocamllabs.io (jonludlam)
+  * comanche: @samoht for irmin
+  * apache: fixed, unused
+  * summer: developer dev machine (linux) with lots of accounts
+  * autumn: magnus for irmin benchmarking
+  * winter: shakthi/tom kelly for benchmarking
+  * spring : shakthi/damien for OCaml GC sandmark
 - TODO ppc64
 - TODO arm64
 
