@@ -33,9 +33,6 @@ This page documents the infrastructure requirements of the OCaml open-source too
 
 
 ## Continuous Benchmarking
-- [`bench`/`caelum-513`](http://bench.ocamllabs.io/)
-   - Public facing operf-micro benchmarks http://bench.ocamllabs.io/
- 
 - [`bench2`/`caelum-614`](http://bench2.ocamllabs.io/) 
    - Public facing sandmark benchmarks http://bench2.ocamllabs.io/
    - OCaml custom branch sandmark benchmarks http://bench2.ocamllabs.io:8083/
