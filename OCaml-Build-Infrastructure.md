@@ -39,6 +39,7 @@ Users can access this information through a variety of mechanisms:
   * autumn: magnus for irmin benchmarking
   * winter: shakthi/tom kelly for benchmarking
   * spring : shakthi/damien for OCaml GC sandmark
+  * caelum-614 : shakthi/tom kelly for benchmarking (bench2.ocamllabs.io)
 - TODO ppc64
 - TODO arm64
 
