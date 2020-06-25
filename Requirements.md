@@ -12,6 +12,7 @@ This page documents the infrastructure requirements of the OCaml open-source too
     - Web front-end and OCurrent scheduler.
        * Currently `toxis`, but could/should be a separate, smaller machine.
        * New ci3.ocamllabs.io VM now allocated for the frontend.
+       * Builders: arm64-build-1.ocamllabs.io, x86-build-[1,2,3].ocamllabs.io on Scaleway.
     - Build fleet (`toxis`, `laodoke`, `phoebe`, `m1-a` - see https://github.com/ocurrent/ocaml-ci/blob/master/service/conf.ml#L26)
   - Staging. A similar environment to production, but with a smaller build fleet (e.g. web front-end, scheduler, debian build machine). (**UNALLOCATED**)
 
