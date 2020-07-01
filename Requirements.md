@@ -47,7 +47,7 @@ This page documents the infrastructure requirements of the OCaml open-source too
    - JupyterLab setup to test benchmark comparison notebooks
    - TODO: Migrate F* benchmarks from bench2
 
-- [NEEDED]
+- [`navajo`]
    - A 20+ core machine for continuous running of the parallel benchmark suite in sandmark
    - A machine to run sequential and parallel Jupyter notebook benchmark comparisons as nightly builds (cannot overload winter!)
 
