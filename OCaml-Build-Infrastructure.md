@@ -35,7 +35,8 @@ Users can access this information through a variety of mechanisms:
   * hopi: dra27 and windows
   * cree: jupyter.ocamllabs.io (jonludlam)
   * comanche: @samoht for irmin
-  * apache: fixed, unused
+  * apache: ocurrent build scheduler (talex5/avsm)
+  * navajo: multicore CB machine (kc/shakthi)
   * summer: developer dev machine (linux) with lots of accounts
   * autumn: magnus for irmin benchmarking
   * winter: shakthi/tom kelly for benchmarking
