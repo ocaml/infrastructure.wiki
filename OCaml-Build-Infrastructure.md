@@ -31,6 +31,7 @@ Users can access this information through a variety of mechanisms:
   * michael:
   * raphael:
   * simba:
+  * pima: ci.ocaml.org (talex5/kate)
   * hopi: dra27 and windows
   * cree: jupyter.ocamllabs.io (jonludlam)
   * comanche: @samoht for irmin
