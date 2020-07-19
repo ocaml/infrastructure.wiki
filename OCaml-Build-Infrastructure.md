@@ -12,7 +12,9 @@ Users can access this information through a variety of mechanisms:
   * TODO amd64
 - Packet.net:
   * TODO arm64
-  * TODO amd64
+  * m1a - ocluster
+  * m1bc - ocluster
+  * m1d - TODO freebsd
 - Cambridge Computer Laboratory:
   * aello: 
   * bremusa: benchmarking (tom kelly/sadiq)
