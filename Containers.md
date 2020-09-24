@@ -6,7 +6,8 @@ for various combination of [OCaml](https://ocaml.org) and the
 an opam2 environment, and are particularly suitable for use with continuous integration
 systems such as [Travis CI](https://travis-ci.org).  All the containers are hosted
 on the [Docker Hub ocaml/opam2](http://hub.docker.com/r/ocaml/opam2) repository. Their
-source code is hosted on [gitlab](https://gitlab.com/ocaml-platform/ocaml-containers)
+source code is hosted on
+[Gitlab/ocaml-platform](https://gitlab.com/ocaml-platform/ocaml-containers).
 
 Using it is as simple as:
 
