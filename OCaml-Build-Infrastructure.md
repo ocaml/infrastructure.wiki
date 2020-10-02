@@ -35,7 +35,7 @@ Users can access this information through a variety of mechanisms:
   * simba:
   * pima: ci.ocaml.org (talex5/kate)
   * hopi: dra27 and windows
-  * cree: jupyter.ocamllabs.io (jonludlam)
+  * cree: testing OBuilder (talex5)
   * comanche: @samoht for irmin
   * apache: ocurrent build scheduler (talex5/avsm)
   * navajo: multicore CB machine (kc/shakthi)
