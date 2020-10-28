@@ -18,7 +18,8 @@ Users can access this information through a variety of mechanisms:
 - Cambridge Computer Laboratory:
   * aello: 
   * bremusa: benchmarking (tom kelly/sadiq)
-  * clete: gitlab-runner (amd64, docker/shell)
+  * cree: ocluster (amd64, talex5)
+  * clete: ocluster (amd64, talex5)
   * eumache: hub.ocamllabs.io (jonludlam)
   * hipp: check.ocamllabs.io
   * laodoke: ocaml-ci (talex5/craigfe)
