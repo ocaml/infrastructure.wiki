@@ -1,5 +1,9 @@
 # OCaml Container Infrastructure
 
+**Note**: the information below is out-of-date. The latest images are now at `ocaml/opam` (not `opam2`). They are similar, except that instead of each image containing multiple compilers, each compiler variant is now in a separate image. This makes the images much smaller. See https://github.com/ocurrent/overview/#docker-images for the new build process.
+
+***
+
 This repository contains a set of [Docker](http://docker.com) container definitions
 for various combination of [OCaml](https://ocaml.org) and the
 [opam](https://opam.ocaml.org) package manager.  The containers come preinstalled with
