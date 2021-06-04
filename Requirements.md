@@ -39,19 +39,13 @@ This page documents the infrastructure requirements of the OCaml open-source too
 - [`bench2`/`caelum-614`](http://bench2.ocamllabs.io/) 
    - F* benchmarks http://bench2.ocamllabs.io:8070/
 
-- [`winter`]
-   - Currently staging up-to-date sandmark benchmarks http://winter.ocamllabs.io/ but you need to tunnel to it to see them. 
-   - OCaml custom branch sandmark benchmarks running on port 8083
-   - JupyterLab setup to test benchmark comparison notebooks
-   - TODO: Migrate F* benchmarks from bench2
-
 - [`navajo`]
    - A 20+ core machine for continuous running of the parallel benchmark suite in sandmark
    - A machine to run sequential and parallel Jupyter notebook benchmark comparisons as nightly builds (cannot overload winter!)
 
 ## Multicore development
 
-- [`bremusa`/`128.232.80.167`]
+- [`bremusa`/`128.232.80.167`] & [`winter`]
    - General purpose development benchmarking when needing 20+ cores
    - General purpose multicore testing (and particularly repeated testcase running to find bugs and refine to a small testcase)
    - General purpose multicore development (particularly build and run testsuite prior to pushing PR branches)
@@ -59,4 +53,4 @@ This page documents the infrastructure requirements of the OCaml open-source too
 ## OCaml development
 
 - [`spring`/`128.232.124.188`]
-  - Sandmark instance for OCaml GC development. 
+  - Sandmark instance for OCaml flambda development. 
