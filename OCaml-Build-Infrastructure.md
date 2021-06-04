@@ -17,7 +17,7 @@ Users can access this information through a variety of mechanisms:
   * m1d - TODO freebsd
 - Cambridge Computer Laboratory:
   * aello: 
-  * bremusa: multicore dev, debugging & benchmarking (tom kelly/sadiq)
+  * bremusa: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
   * cree: ocluster (amd64, talex5)
   * clete: ocluster (amd64, talex5)
   * eumache: hub.ocamllabs.io (jonludlam)
@@ -39,15 +39,15 @@ Users can access this information through a variety of mechanisms:
   * cree: testing OBuilder (talex5)
   * comanche: @samoht for irmin
   * apache: ocurrent build scheduler (talex5/avsm)
-  * navajo: multicore CB machine (kc/shakthi)
+  * navajo: multicore CB machine (kc/shakthi/gargi)
   * summer: developer dev machine (linux) with lots of accounts
   * autumn: magnus for irmin benchmarking
-  * winter: shakthi/tom kelly for benchmarking
-  * spring: shakthi/damien for OCaml GC sandmark
+  * winter: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
+  * spring: shakthi/damien for OCaml flambda sandmark
   * caelum-613: 
   * caelum-512: avsm for xen
   * caelum-514: openbsd for opam infra
-  * caelum-614: shakthi/tom kelly for benchmarking (bench2.ocamllabs.io)
+  * caelum-614: F* benchmarking (bench2.ocamllabs.io) (tom kelly)
 - TODO ppc64
 - TODO arm64
 
