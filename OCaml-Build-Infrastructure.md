@@ -17,7 +17,7 @@ Users can access this information through a variety of mechanisms:
   * m1d - TODO freebsd
 - Cambridge Computer Laboratory:
   * aello: 
-  * bremusa: benchmarking (tom kelly/sadiq)
+  * bremusa: multicore dev, debugging & benchmarking (tom kelly/sadiq)
   * cree: ocluster (amd64, talex5)
   * clete: ocluster (amd64, talex5)
   * eumache: hub.ocamllabs.io (jonludlam)
