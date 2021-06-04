@@ -44,7 +44,7 @@ Users can access this information through a variety of mechanisms:
   * autumn: magnus for irmin benchmarking
   * winter: shakthi/tom kelly for benchmarking
   * spring: shakthi/damien for OCaml GC sandmark
-  * caelum-613: shagun/kc/avsm for multicore tracing
+  * caelum-613: 
   * caelum-512: avsm for xen
   * caelum-514: openbsd for opam infra
   * caelum-614: shakthi/tom kelly for benchmarking (bench2.ocamllabs.io)
