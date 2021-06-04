@@ -44,9 +44,9 @@ Users can access this information through a variety of mechanisms:
   * autumn: magnus for irmin benchmarking
   * winter: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
   * spring: shakthi/damien for OCaml flambda sandmark
-  * caelum-613: 
   * caelum-512: avsm for xen
   * caelum-514: openbsd for opam infra
+  * caelum-613: 
   * caelum-614: F* benchmarking (bench2.ocamllabs.io) (tom kelly)
 - TODO ppc64
 - TODO arm64
