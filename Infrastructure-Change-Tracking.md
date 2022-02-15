@@ -1,15 +1,17 @@
 # Q1 2022
 
 deploy v3.ocaml.org:
-- [ ] create deploy.ci.ocaml.org and deploy itself (@mtelvers, @tmcgilchrist)
+
 - [ ] github ocaml/ocaml.org repo renamed to ocaml/v2.ocaml.org/. (@avsm) 
-- [ ] check redirects work and deployment succeeds
 - [ ] github ocaml/v3.ocaml.org-server repo renamed to ocaml/ocaml.org 
 - [ ] github archive ocaml/v3.ocaml.org is archived and renamed to ocaml/v3.ocaml.org-rescript
+- [ ] create deploy.ci.ocaml.org and deploy itself (@mtelvers, @tmcgilchrist)
 - [ ] deploy v2.ocaml.org using deploy.ci.ocaml.org to https://v2.ocaml.org/
 - [ ] docs-data.ocaml.org deployed with deploy.ci.ocaml.org
+- [ ] check redirects work and deployment succeeds
 - [ ] ocaml.org points to v3.ocaml.org. New site is live!
 
+then:
 - [ ] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org and generates good images (@tmcgilchrist).
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
