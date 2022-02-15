@@ -3,13 +3,13 @@
 deploy v3.ocaml.org:
 
 - [ ] github ocaml/ocaml.org repo renamed to ocaml/v2.ocaml.org/. (@avsm) 
-- [ ] github ocaml/v3.ocaml.org-server repo renamed to ocaml/ocaml.org 
-- [ ] github archive ocaml/v3.ocaml.org is archived and renamed to ocaml/v3.ocaml.org-rescript
+- [ ] github ocaml/v3.ocaml.org-server repo renamed to ocaml/ocaml.org (@avsm) 
+- [ ] github archive ocaml/v3.ocaml.org is archived and renamed to ocaml/v3.ocaml.org-rescript (@avsm) 
 - [ ] create deploy.ci.ocaml.org and deploy itself (@mtelvers, @tmcgilchrist)
-- [ ] deploy v2.ocaml.org using deploy.ci.ocaml.org to https://v2.ocaml.org/
-- [ ] docs-data.ocaml.org deployed with deploy.ci.ocaml.org
-- [ ] check redirects work and deployment succeeds
-- [ ] ocaml.org points to v3.ocaml.org. New site is live!
+- [ ] deploy v2.ocaml.org using deploy.ci.ocaml.org to https://v2.ocaml.org/ (@mtelvers, @tmcgilchrist)
+- [ ] docs-data.ocaml.org deployed with deploy.ci.ocaml.org (@mtelvers, @tmcgilchrist)
+- [ ] check redirects work and deployment succeeds (@tmattio)
+- [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
 
 then:
 - [ ] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org and generates good images (@tmcgilchrist).
