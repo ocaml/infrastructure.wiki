@@ -18,6 +18,7 @@ then:
 - [ ] test generated images via opam init pointing to opam-3.ocaml.org
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
+- [ ] Migrate ocaml.org images into official ocaml ops account.
 
 docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
