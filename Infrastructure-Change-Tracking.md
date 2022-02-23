@@ -12,7 +12,9 @@ deploy v3.ocaml.org:
 - [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
 
 then:
-- [ ] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org and generates good images (@tmcgilchrist).
+- [ ] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
+- [ ] trigger rebuilds via ocurrent watching ocaml/opam-repository
+- [ ] test generated images via opam init pointing to opam-3.ocaml.org
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
 
