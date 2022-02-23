@@ -28,6 +28,7 @@ docs bulk building:
 
 misc:
 - [ ] watch.ocaml.org needs some deployment help
+- [ ] add status.ocaml.org for monitoring
 - [ ] remove forge.ocaml dns entries (@avsm)
 - [ ] decommission oauth.ocaml.org (@avsm)
 - [ ] decommission opam-0.ocaml.org (@avsm)
