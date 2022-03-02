@@ -12,7 +12,7 @@ deploy v3.ocaml.org:
 - [ ] check redirects work and deployment succeeds (@tmattio)
 - [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
 
-then:
+Migrate opam.ocaml.org:
 - [ ] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
 - [ ] trigger rebuilds via ocurrent watching ocaml/opam-repository
 - [ ] test generated images via opam init pointing to opam-3.ocaml.org
@@ -20,13 +20,13 @@ then:
 - [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
 
-docs bulk building:
+Docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
 - [ ] docs-staging: move away from caelum.
 - [ ] docs-ci: plan for moving from eumache.cl.cam.ac.uk to building on ocurrent cluster
 - [ ] move status.ci3.ocamllabs.io to status.ci.ocaml.org
 
-misc:
+Future ocaml.org infrastructure maintenance:
 - [ ] watch.ocaml.org needs some deployment help
 - [ ] add status.ocaml.org for monitoring
 - [ ] remove forge.ocaml dns entries (@avsm)
