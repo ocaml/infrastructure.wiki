@@ -6,7 +6,7 @@ deploy v3.ocaml.org:
 - [x] github ocaml/v3.ocaml.org-server repo renamed to ocaml/ocaml.org (@avsm) 
 - [x] github archive ocaml/v3.ocaml.org is archived and renamed to ocaml/v3.ocaml.org-rescript (@avsm) 
 - [x] create deploy.ci.ocaml.org and deploy itself (@mtelvers, @tmcgilchrist)
-- [ ] deploy v2.ocaml.org using deploy.ci.ocaml.org to https://v2.ocaml.org/ (@mtelvers, @tmcgilchrist)
+- [x] deploy v2.ocaml.org using deploy.ci.ocaml.org to https://v2.ocaml.org/ (@mtelvers, @tmcgilchrist)
 - [ ] docs-data.ocaml.org deployed with deploy.ci.ocaml.org (@mtelvers, @tmcgilchrist)
 - [ ] Add all hosts to ansible configuration (including opam-3, v2.ocaml.org, deploy.ci.ocaml.org) (@mtelvers, @tmcgilchrist)
 - [ ] check redirects work and deployment succeeds (@tmattio)
