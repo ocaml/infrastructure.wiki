@@ -6,15 +6,61 @@ Users can access this information through a variety of mechanisms:
 
 - the [opam-ci](Using-the-opam-ci-tool) CLI tool
 
-## Available Machines
+## Cluster Worker Machines
 
-- Rackspace:
-  * TODO amd64
-- Packet.net:
-  * TODO arm64
-  * m1a - ocluster
-  * m1bc - ocluster
-  * m1d - TODO freebsd
+- linux-x86_64
+  * apache (Dell PowerEdge R7425): 128 threads
+  * asteria (Dell PowerEdge R6525): 256 threads
+  * clete (Dell PowerEdge R630): 72 threads
+  * cree (Dell PowerEdge R7425): 128 threads
+  * doris (Dell PowerEdge R6525): 256 threads
+  * hipp (Dell PowerEdge R630): 72 threads
+  * iphito (Dell PowerEdge R6525): 256 threads
+  * laodoke (Dell PowerEdge R630): 72 threads
+  * m1-a (Supermicro SYS-2028BT-HNC0R+/X10DRT-B+): 48 threads
+  * m1-b (Supermicro SYS-2028BT-HNC0R+/X10DRT-B+): 48 threads
+  * m1-c (Supermicro SYS-2028BT-HNC0R+/X10DRT-B+): 48 threads
+  * marpe (Dell PowerEdge R6525): 256 threads
+  * phoebe (Dell PowerEdge R630): 72 threads
+  * pima (Dell PowerEdge R7425): 128 threads
+  * x86-bm-1 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-2 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-3 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-4 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-5 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-6 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-7 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-8 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-9 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-10 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-11 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-12 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-13 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+  * x86-bm-14 (Quanta Cloud QuantaPlex T22HF-1U/S5HF MB): 32 threads
+
+- linux-ppc64
+  * orithia (Raptor Talos II): 176 threads
+  * oya (IBM PowerNV 9006-22P): 128 threads
+  * pisto (IBM Power System S812LC): 80 threads
+  * prothoe (IBM Power System S812LC): 80 threads
+  * scyleia (Raptor Talos II): 176 threads
+
+- linux-arm64
+  * ainia (Avantek Ampere(TM) Mt Snow): 80 threads
+  * arm64-jade-1 (Avantek Ampere(TM) Mt Jade): 160 threads
+  * arm64-jade-2 (Avantek Ampere(TM) Mt Jade): 160 threads
+  * kydoime (Avantek Ampere(TM) Mt Snow): 80 threads
+  * molpadia (Avantek Ampere(TM) Mt Snow): 80 threads
+  * okypous (Avantek Ampere(TM) Mt Snow): 80 threads
+
+- windows-x86_64
+  * odawa (Dell PowerEdge R6525): 256 threads
+
+- linux-s390x
+  * s390x (IBM/S390): 4 threads
+
+## Other Machines
+
 - Cambridge Computer Laboratory:
   * aello: 
   * bremusa: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
@@ -48,8 +94,6 @@ Users can access this information through a variety of mechanisms:
   * caelum-514: openbsd for opam infra
   * caelum-613: v3.ocaml.org
   * caelum-614: F* benchmarking (bench2.ocamllabs.io) (tom kelly)
-- TODO ppc64
-- TODO arm64
 
 ### Cambridge Computer Laboratory
 
