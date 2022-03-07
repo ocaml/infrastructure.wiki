@@ -140,13 +140,37 @@ set service dhcp-server global-parameters "class &quot;UEFI-bytecode&quot; { mat
 
 ### Petitboot
 
-The Power9 machines run Petitboot which is co
+The Power9 machines run Petitboot which negates the need to PXE boot the machines.  First, download the Ubuntu ISO for PPC64: [ubuntu-21.10-live-server-ppc64el.iso](https://cdimage.ubuntu.com/ubuntu/releases/21.10/release/ubuntu-21.10-live-server-ppc64el.iso).  Extract the `/casper` folder and stage it on a web server.
+
+Furthermore, stage a configuration file `petitboot.conf` on a web server containing the following:
 
 ```
 label Ubuntu 21.10 ppc64el
         kernel http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el/casper/vmlinux
         initrd http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el/casper/initrd
         append ip=dhcp url=http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el.iso
+```
+
+Then add a DHCP option to provide the URL to the Petitboot environment:
+
+```
+global-parameters "class &quot;Arch-Unknown&quot; { match if option arch = 00:0e; option pxelinux-configfile &quot;http://doc.ocamllabs.io:8080/caelum-petitboot.conf&quot;; }"
+```
+
+### Windows
+
+Windows remote booting can be added to Netboot.xyz by creating a Windows Lite Touch installation ISO using Microsoft Deployment Toolkit.
+
+```shell=
+mount LiteTouchPE_x64.iso /mnt
+mkdir /netbootxyz/assets/windows/x64
+cp -r /mnt/* /netbootxyz/assets/windows/x64
+```
+
+And updating the Netboot.xyz config file `boot.cfg` setting
+
+```
+set win_base_url http://doc.ocamllabs.io:8080/windows
 ```
 
 ### Packet filter
