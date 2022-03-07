@@ -140,9 +140,9 @@ set service dhcp-server global-parameters "class &quot;UEFI-bytecode&quot; { mat
 
 ### Petitboot
 
-The Power9 machines run Petitboot which negates the need to PXE boot the machines.  First, download the Ubuntu ISO for PPC64: [ubuntu-21.10-live-server-ppc64el.iso](https://cdimage.ubuntu.com/ubuntu/releases/21.10/release/ubuntu-21.10-live-server-ppc64el.iso).  Extract the `/casper` folder and stage it on a web server.
+The Power9 machines run Petitboot which negates the need to PXE boot the machines.  First, download the Ubuntu ISO for PPC64: [ubuntu-21.10-live-server-ppc64el.iso](https://cdimage.ubuntu.com/ubuntu/releases/21.10/release/ubuntu-21.10-live-server-ppc64el.iso).  Extract the `/casper` folder and stage it and the ISO file on a web server.
 
-Furthermore, stage a configuration file `petitboot.conf` on a web server containing the following:
+Furthermore, stage a configuration file called `petitboot.conf` on a web server containing the following:
 
 ```
 label Ubuntu 21.10 ppc64el
@@ -151,13 +151,13 @@ label Ubuntu 21.10 ppc64el
         append ip=dhcp url=http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el.iso
 ```
 
-Then add a DHCP option to provide the URL to the Petitboot environment:
+Then add a DHCP option to provide the URL of the configuration to the Petitboot environment:
 
 ```
 global-parameters "class &quot;Arch-Unknown&quot; { match if option arch = 00:0e; option pxelinux-configfile &quot;http://doc.ocamllabs.io:8080/caelum-petitboot.conf&quot;; }"
 ```
 
-### Windows
+### Microsoft Windows
 
 Windows remote booting can be added to Netboot.xyz by creating a Windows Lite Touch installation ISO using Microsoft Deployment Toolkit.
 
@@ -172,6 +172,79 @@ And updating the Netboot.xyz config file `boot.cfg` setting
 ```
 set win_base_url http://doc.ocamllabs.io:8080/windows
 ```
+
+### Dynamic DNS
+
+`doc.ocamllabs.io` also runs bind (`apt install bind9`) which is configured with these blocks in `/etc/bind/named.conf.local`.  The reverse zone isn't used but is included to avoid the error messages as the EdgeMax tries to update it.
+
+```
+zone "caelum.tarides.com" {
+	type master;
+	file "/var/lib/bind/db.caelum";
+	allow-update { key rndc-key; };
+	allow-transfer { none; };
+};
+
+zone "124.232.128.in-addr.arpa" {
+        type master;
+        file "/var/lib/bind/db.124.232.128";
+        allow-update { key rndc-key; };
+        allow-transfer { none; };
+};
+```
+
+And in `/var/lib/bind/db.caelum` add the following
+
+```
+;
+; BIND data file for Caelum network
+;
+$TTL	604800
+@	IN	SOA	doc.caelum.tarides.com. mark.tarides.com. (
+			      5		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+;
+@	IN	NS	doc.caelum.tarides.com.
+
+doc	IN	A	128.232.124.240
+```
+
+And in `/var/lib/bind/db.124.232.128` add the following
+
+```
+$TTL 604800     ; 1 week
+124.232.128.in-addr.arpa IN SOA doc.caelum.tarides.com. mark.tarides.com. (
+                                84         ; serial
+                                604800     ; refresh (1 week)
+                                86400      ; retry (1 day)
+                                2419200    ; expire (4 weeks)
+                                604800     ; minimum (1 week)
+                                )
+                        NS      doc.
+240                     PTR     doc.caelum.tarides.com.
+```
+
+These glue records are included in the `tardies.com` domain:
+
+```
+doc.caelum 1800 IN A 128.232.124.240
+caelum 1800 IN NS doc.caelum.tarides.com.
+```
+
+And on the EdgeMax turn on `dynamic-dns-updates` and provide the configuration via `global-parameters`:
+
+```
+set service dhcp-server dynamic-dns-update enable true  
+set service dhcp-server global-parameters "key rndc-key { algorithm hmac-md5; secret &quot;XXX&quot;; };"
+set service dhcp-server global-parameters "zone caelum.tarides.com. { primary 128.232.124.240; key rndc-key; }"
+set service dhcp-server global-parameters "ddns-domainname &quot;caelum.tarides.com.&quot;;"
+set service dhcp-server global-parameters "zone 124.232.128.in-addr.arpa { primary 128.232.124.240; key rndc-key; }"
+```
+
+
 
 ### Packet filter
 
