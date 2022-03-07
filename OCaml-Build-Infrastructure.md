@@ -1,4 +1,4 @@
-*This page is work in progress, by @avsm*
+*This page is work in progress, by @avsm and @mtelvers*
 
 There is a hosted machine cluster operated by OCaml Labs that runs regular health checks against the opam package repository, and also runs 'cron' jobs to keep the operational side of things running.
 
@@ -89,11 +89,69 @@ Users can access this information through a variety of mechanisms:
   * caelum-613: v3.ocaml.org
   * caelum-614: F* benchmarking (bench2.ocamllabs.io) (tom kelly)
 
-### Cambridge Computer Laboratory
+## Cambridge Computer Laboratory
 
-#### Packet filter
+### PXE Booting for Linux AMD64 and ARM64 via UEFI and BIOS
 
-There is an edgerouter at `gw.ocamllabs.io` that acts as a router and packet filter for the internal machines.  A quick guide to using it is via an ssh terminal is:
+PXE booting is provided by [Netboot.xyz](https://Netboot.xyz) which is running via Docker on `doc.ocamllabs.io`. 
+
+This is the `docker-compose.yml` file
+
+```
+---
+version: "2.1"
+services:
+  netbootxyz:
+    image: ghcr.io/netbootxyz/netbootxyz
+    container_name: netbootxyz
+    environment:
+      - MENU_VERSION=2.0.47 # optional
+    volumes:
+      - /netbootxyz/config:/config
+      - /netbootxyz/assets:/assets
+    ports:
+      - 3000:3000
+      - 69:69/udp
+      - 8080:80
+    restart: unless-stopped
+```
+
+Which is started using:
+
+```shell=
+docker-compose up -d netbootxyz
+```
+
+The Computer Lab primarily uses serial ports (via iDRAC) for console access.  Therefore, it is necessary to edit `/netbootxyz/config/menus/boot.cfg` and configure the serial port console:
+
+```
+set cmdline console=tty0 console=ttyS1,115200n8
+```
+
+The following global parameters are included in the DHCP server configuration on the Ubiquiti EdgeRouter which selects the correct PXE image depending upon the machine architecture.
+
+```
+set service dhcp-serverbootfile-server doc.ocamllabs.io
+set service dhcp-server global-parameters "class &quot;BIOS-x86&quot; { match if option arch = 00:00; filename &quot;netboot.xyz.kpxe&quot;; }"
+set service dhcp-server global-parameters "class &quot;UEFI-x64&quot; { match if option arch = 00:09; filename &quot;netboot.xyz.efi&quot;; }"
+set service dhcp-server global-parameters "class &quot;UEFI-ARM64&quot; { match if option arch = 00:0b; filename &quot;netboot.xyz-arm64.efi&quot;; }"
+set service dhcp-server global-parameters "class &quot;UEFI-bytecode&quot; { match if option arch = 00:07; filename &quot;netboot.xyz.efi&quot;; }"
+```
+
+### Petitboot
+
+The Power9 machines run Petitboot which is co
+
+```
+label Ubuntu 21.10 ppc64el
+        kernel http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el/casper/vmlinux
+        initrd http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el/casper/initrd
+        append ip=dhcp url=http://doc.ocamllabs.io:8080/ubuntu-21.10-live-server-ppc64el.iso
+```
+
+### Packet filter
+
+There is an Ubiquiti EdgeRouter at `gw.ocamllabs.io` that acts as a router and packet filter for the internal machines.  A quick guide to using it is via an ssh terminal is:
 
 ```
 $ configure
