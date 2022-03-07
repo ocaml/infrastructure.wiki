@@ -64,12 +64,8 @@ Users can access this information through a variety of mechanisms:
 - Cambridge Computer Laboratory:
   * aello: 
   * bremusa: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
-  * cree: ocluster (amd64, talex5)
-  * clete: ocluster (amd64, talex5)
   * eumache: hub.ocamllabs.io (jonludlam)
   * hipp: xcp-ng test (avsm)
-  * laodoke: ocaml-ci (talex5/craigfe)
-  * phoebe: ocaml-ci (talex5/craigfe)
   * toxis: ci.ocamllabs.io
   * grumpy:
   * dopey:
@@ -82,9 +78,7 @@ Users can access this information through a variety of mechanisms:
   * simba:
   * pima: ci.ocaml.org (talex5/kate)
   * hopi: dra27 and windows
-  * cree: testing OBuilder (talex5)
   * comanche: @samoht for irmin
-  * apache: ocurrent build scheduler (talex5/avsm)
   * navajo: multicore CB machine (kc/shakthi/gargi)
   * summer: developer dev machine (linux) with lots of accounts
   * autumn: magnus for irmin benchmarking
