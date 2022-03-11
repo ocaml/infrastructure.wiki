@@ -62,20 +62,20 @@ Users can access this information through a variety of mechanisms:
 ## Other Machines
 
 - Cambridge Computer Laboratory:
-  * aello: 
+  * aello: avsm dev
   * bremusa: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
   * eumache: hub.ocamllabs.io (jonludlam)
   * hipp: xcp-ng test (avsm)
   * toxis: ci.ocamllabs.io
-  * grumpy:
-  * dopey:
-  * roo: (slow i/o. 48 core)
-  * tigger: (slow i/o. 48 core)
-  * uriel:
-  * gabriel:
-  * michael:
-  * raphael:
-  * simba:
+  * grumpy: benchmarking
+  * dopey: off
+  * roo: benchmarking
+  * tigger: off (slow i/o. 48 core)
+  * uriel: off
+  * Gabriel: hardware fault
+  * Michael: spare
+  * raphael: hardware fault
+  * simba: 
   * pima: ci.ocaml.org (talex5/kate)
   * hopi: dra27 and windows
   * comanche: @samoht for irmin
@@ -84,10 +84,10 @@ Users can access this information through a variety of mechanisms:
   * autumn: magnus for irmin benchmarking
   * winter: multicore dev, debugging & benchmarking (tom kelly/sadiq/engil)
   * spring: shakthi/damien for OCaml flambda sandmark
-  * caelum-512: avsm for xen
-  * caelum-514: openbsd for opam infra
-  * caelum-613: v3.ocaml.org
-  * caelum-614: F* benchmarking (bench2.ocamllabs.io) (tom kelly)
+  * caelum-512: off (previously: avsm for xen)
+  * caelum-514: off (previously: openbsd for opam infra)
+  * caelum-613: off (previously: v3.ocaml.org)
+  * caelum-614: off (previously: F* benchmarking (bench2.ocamllabs.io) (tom kelly)
 
 ## Cambridge Computer Laboratory
 
