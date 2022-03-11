@@ -2,8 +2,4 @@
 *Maintainer: Anil Madhavapeddy* 
 
 This is the mailing list infrastructure for the community.
-
-Any User can request the creation of a list for their needs by asking 
-on infrastructure@lists.ocaml.org. It is intended that package
-maintainers and user groups will make use of this facility as well as working
-groups and larger projects.
+This has now been moved to a [read-only mode](https://discuss.ocaml.org/t/lists-ocaml-org-service-temporarily-sunsetted/8692) until we have a post-Mailman2 strategy for new lists.
