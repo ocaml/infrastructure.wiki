@@ -12,13 +12,15 @@ deploy v3.ocaml.org:
 - [X] Check v2.ocaml.org links and redirects work (@tmattio)
 - [X] check redirects work and deployment succeeds (@tmattio)
 - [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
+- [ ] Document the how and where of the new infrastructure. (@tmcgilchrist)
 
 Migrate opam.ocaml.org:
-- [ ] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
-- [ ] trigger rebuilds via ocurrent watching ocaml/opam-repository
+- [X] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
+- [ ] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist)
 - [ ] test generated images via opam init pointing to opam-3.ocaml.org
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
+- [ ] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
 
 Docs bulk building:
