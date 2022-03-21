@@ -22,6 +22,7 @@ Migrate opam.ocaml.org:
 - [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
 - [ ] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
+- [ ] Setup staging version of opam.ocaml.org 
 
 Docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
