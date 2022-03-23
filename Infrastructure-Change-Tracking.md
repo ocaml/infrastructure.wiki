@@ -19,8 +19,8 @@ Migrate opam.ocaml.org:
 - [ ] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist)
 - [ ] test generated images via opam init pointing to opam-3.ocaml.org
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
-- [ ] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org 
-- [ ] provide deploy.ci.ocaml.org notifications to slack / matrix 
+- [X] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org
+- [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
 - [ ] Setup staging version of opam.ocaml.org 
 
