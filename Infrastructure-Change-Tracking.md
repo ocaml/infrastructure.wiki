@@ -31,6 +31,7 @@ Docs bulk building:
 - [ ] move status.ci3.ocamllabs.io to status.ci.ocaml.org
 
 Future ocaml.org infrastructure maintenance:
+- [ ] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
 - [ ] watch.ocaml.org needs some deployment help
 - [ ] add status.ocaml.org for monitoring
 - [ ] remove forge.ocaml dns entries (@avsm)
@@ -38,7 +39,6 @@ Future ocaml.org infrastructure maintenance:
 - [ ] decommission opam-0.ocaml.org (@avsm)
 - [ ] inbox.ocaml.org needs to be migrated from rackspace
 - [ ] move staging.ocaml.org to work with v3.ocaml.org
-- [ ] create opam-staging.ocaml.org
 - [ ] discord bot on discord.ocaml.org
 - [ ] figure out what www2.ocaml.org is pointing to (@avsm)
 - [ ] remove planet.ocaml.org dns (@avsm)
