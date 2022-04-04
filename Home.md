@@ -6,7 +6,7 @@ If you have any questions about this, please either contact the public [infrastr
 
 # GitHub Organisations
 
-The primary source of code that drives the infrastructure is the [ocaml/](https://github.com/ocaml) organisation on GitHub. You can find more information about the individual code repositories in [[OCaml-Project-Repositories]].
+The primary source of code that drives the infrastructure is the [ocaml](https://github.com/ocaml) organisation on GitHub. You can find more information about the individual code repositories in [[OCaml-Project-Repositories]].
 
 The team tracks ongoing work via [[Infrastructure-Change-Tracking]].
 
