@@ -8,7 +8,7 @@ deploy v3.ocaml.org:
 - [x] create deploy.ci.ocaml.org and deploy itself (@mtelvers, @tmcgilchrist)
 - [x] deploy v2.ocaml.org using deploy.ci.ocaml.org to https://v2.ocaml.org/ (@mtelvers, @tmcgilchrist)
 - [x] docs-data.ocaml.org deployed with https://deploy.ci.ocaml.org (@mtelvers, @tmcgilchrist)
-- [ ] Add all hosts to ansible configuration (including opam-3, v2.ocaml.org, deploy.ci.ocaml.org) (@mtelvers, @tmcgilchrist)
+- [x] Add all hosts to ansible configuration (including opam-3, v2.ocaml.org, deploy.ci.ocaml.org) (@mtelvers, @tmcgilchrist)
 - [X] Check v2.ocaml.org links and redirects work (@tmattio)
 - [X] check redirects work and deployment succeeds (@tmattio)
 - [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
@@ -16,8 +16,8 @@ deploy v3.ocaml.org:
 
 Migrate opam.ocaml.org:
 - [X] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
-- [ ] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist)
-- [ ] test generated images via opam init pointing to opam-3.ocaml.org
+- [x] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist)
+- [x] test generated images via opam init pointing to opam-3.ocaml.org
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [X] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org
 - [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
