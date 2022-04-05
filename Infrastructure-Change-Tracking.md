@@ -1,6 +1,6 @@
 # Q1 2022
 
-deploy v3.ocaml.org:
+## deploy v3.ocaml.org:
 
 - [x] github ocaml/ocaml.org repo renamed to ocaml/v2.ocaml.org/. (@avsm) 
 - [x] github ocaml/v3.ocaml.org-server repo renamed to ocaml/ocaml.org (@avsm) 
@@ -14,7 +14,7 @@ deploy v3.ocaml.org:
 - [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
 - [ ] Document the how and where of the new infrastructure. (@tmcgilchrist)
 
-Migrate opam.ocaml.org:
+## Migrate opam.ocaml.org:
 - [X] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
 - [x] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist)
 - [x] test generated images via opam init pointing to opam-3.ocaml.org
@@ -24,13 +24,13 @@ Migrate opam.ocaml.org:
 - [ ] Migrate ocaml.org images into official ocaml ops account.
 - [ ] Setup staging version of opam.ocaml.org 
 
-Docs bulk building:
+## Docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
 - [ ] docs-staging: move away from caelum.
 - [ ] docs-ci: plan for moving from eumache.cl.cam.ac.uk to building on ocurrent cluster
 - [ ] move status.ci3.ocamllabs.io to status.ci.ocaml.org
 
-Future ocaml.org infrastructure maintenance:
+## Future ocaml.org infrastructure maintenance:
 - [ ] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
 - [ ] watch.ocaml.org needs some deployment help
 - [ ] add status.ocaml.org for monitoring
