@@ -26,13 +26,11 @@ These are the core OCaml compiler and tools. Some components formerly in the mai
 * [/opam2web](https://github.com/ocaml/opam2web): A tool to generate websites from OPAM repositories
 
 ## OCaml.org website and Infrastructure  
-* [/ocaml.org](https://github.com/ocaml/ocaml.org): Implementation of the [ocaml.org](http://ocaml.org/) website   
-* [/ocaml.org-media](https://github.com/ocaml/ocaml.org-media): Media files not included in [ocaml.org](https://github.com/ocaml/ocaml.org)  
-* [/ocaml.org-infratest](https://github.com/ocaml/ocaml.org-infratest): Tests for [ocaml.org](http://ocaml.org/) websites and services
+* [/ocaml.org](https://github.com/ocaml/ocaml.org): Implementation of the [ocaml.org](http://v3.ocaml.org/) website
+* [/v2.ocaml.org](https://github.com/ocaml/v2.ocaml.org): Previous implementation of [ocaml.org](https://v2.ocaml.org) website
 * [/ocaml-logo](https://github.com/ocaml/ocaml-logo): Official logo for OCaml
-* [/ocaml.org-scripts](https://github.com/ocaml/ocaml.org-scripts): Scripts for the ocaml.org infrastructure machines
 * [/platform-blog](https://github.com/ocaml/platform-blog): OPAM blog
-* [/precheck](https://github.com/ocaml/precheck): Send large patches to CI before they are pushed to the main repository
+* [/ocaml.org-media](https://github.com/ocaml/ocaml.org-media): Media files not included in [ocaml.org](https://github.com/ocaml/ocaml.org)  
 
 # Containers and Continuous Integration
 
