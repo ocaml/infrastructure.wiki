@@ -26,6 +26,8 @@ The team tracks ongoing work via [[Infrastructure-Change-Tracking]].
 
 ## [[discord.ocaml.org]]
 
+## [[deploy.ci.ocaml.org]]
+
 # Proposed Projects
 
 ## [[OCamlot]]
