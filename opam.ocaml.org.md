@@ -28,7 +28,7 @@ automated build and deployment pipeline written in OCaml, and based off docker i
 [ocurrent/opam.ocaml.org](https://hub.docker.com/r/ocurrent/opam.ocaml.org) on docker hub. The pipeline is available at [deploy.ci.ocaml.org](https://deploy.ci.ocaml.org) under opam2web.
 
 *URL: <https://opam-3.ocaml.org>*  
-*Maintainers: Tim McGilchrist, Others? *
+*Maintainers: Tim McGilchrist, Others?*
 
 Website and server infrastructure for OPAM, the OCaml Package Manager.
 
