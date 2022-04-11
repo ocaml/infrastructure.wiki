@@ -22,13 +22,14 @@ The "official" meta-data repository is currently hosted at <https://opam.ocaml.o
 
 # New Version
 
-A new version of the opam website deployment is being developed to replace the existing version.
+Replacement for existing opam.ocaml.org infrastructure.
+
 The new version uses the same `opam2web` tool to generate a website from an opam repository, along with a
 automated build and deployment pipeline written in OCaml, and based off docker images published under
 [ocurrent/opam.ocaml.org](https://hub.docker.com/r/ocurrent/opam.ocaml.org) on docker hub. The pipeline is available at [deploy.ci.ocaml.org](https://deploy.ci.ocaml.org) under opam2web.
 
 *URL: <https://opam-3.ocaml.org>*  
-*Maintainers: Tim McGilchrist, Others?*
+*Maintainers: Tim McGilchrist, Mark Telvers*
 
 Website and server infrastructure for OPAM, the OCaml Package Manager.
 
