@@ -12,7 +12,7 @@
 - [X] Check v2.ocaml.org links and redirects work (@tmattio)
 - [X] check redirects work and deployment succeeds (@tmattio)
 - [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
-- [ ] Document the how and where of the new infrastructure. (@tmcgilchrist)
+- [X] Document the how and where of the new infrastructure. (@tmcgilchrist)
 
 ## Migrate opam.ocaml.org:
 - [X] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
@@ -22,7 +22,7 @@
 - [X] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org
 - [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
-- [ ] Setup staging version of opam.ocaml.org 
+- [ ] Setup staging version of opam.ocaml.org.
 
 ## Docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
@@ -31,7 +31,7 @@
 - [ ] move status.ci3.ocamllabs.io to status.ci.ocaml.org
 
 ## Future ocaml.org infrastructure maintenance:
-- [ ] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
+- [X] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
 - [ ] watch.ocaml.org needs some deployment help
 - [ ] add status.ocaml.org for monitoring
 - [ ] remove forge.ocaml dns entries (@avsm)
@@ -44,3 +44,4 @@
 - [ ] remove planet.ocaml.org dns (@avsm)
 - [ ] remove tools.ocaml.org DNS (@avsm)
 - [ ] remove preview.ocaml.org VM from rackspace and remove DNS (@avsm)
+- [ ] Provide publicly available contact details for infrastructure e.g Is infrastructure@lists.ocaml.org still relevant?
