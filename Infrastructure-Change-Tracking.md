@@ -22,6 +22,7 @@
 - [X] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org
 - [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
+- [ ] Setup new deployer pipeline for ocaml-opam/opam2web deployments
 - [ ] Setup staging version of opam.ocaml.org.
 
 ## Docs bulk building:
