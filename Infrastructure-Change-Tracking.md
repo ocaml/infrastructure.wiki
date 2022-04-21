@@ -24,6 +24,7 @@
 - [ ] Migrate ocaml.org images into official ocaml ops account.
 - [ ] Setup new deployer pipeline for ocaml-opam/opam2web deployments
 - [ ] Setup staging version of opam.ocaml.org.
+- [ ] trigger rebuilds via ocurrent watching ocaml/platform-blog (@tmcgilchrist)
 
 ## Docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
