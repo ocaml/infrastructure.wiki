@@ -16,15 +16,15 @@
 
 ## Migrate opam.ocaml.org:
 - [X] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
-- [x] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist)
+- [x] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist) https://github.com/ocurrent/ocurrent-deployer/pull/107
 - [x] test generated images via opam init pointing to opam-3.ocaml.org
 - [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [X] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org
 - [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
-- [ ] Setup new deployer pipeline for ocaml-opam/opam2web deployments
-- [ ] Setup staging version of opam.ocaml.org.
-- [ ] trigger rebuilds via ocurrent watching ocaml/platform-blog (@tmcgilchrist)
+- [X] Setup new deployer pipeline for ocaml-opam/opam2web deployments
+- [ ] Setup staging version of opam.ocaml.org. (@mtelvers)
+- [X] trigger rebuilds via ocurrent watching ocaml/platform-blog (@tmcgilchrist) https://github.com/ocurrent/ocurrent-deployer/pull/107
 
 ## Docs bulk building:
 - [ ] remove docs-dream.ocaml.org from DNS.
