@@ -11,7 +11,7 @@
 - [x] Add all hosts to ansible configuration (including opam-3, v2.ocaml.org, deploy.ci.ocaml.org) (@mtelvers, @tmcgilchrist)
 - [X] Check v2.ocaml.org links and redirects work (@tmattio)
 - [X] check redirects work and deployment succeeds (@tmattio)
-- [ ] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
+- [x] ocaml.org points to v3.ocaml.org. New site is live! (@avsm)
 - [X] Document the how and where of the new infrastructure. (@tmcgilchrist)
 
 ## Migrate opam.ocaml.org:
