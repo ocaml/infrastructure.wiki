@@ -23,7 +23,7 @@
 - [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
 - [X] Setup new deployer pipeline for ocaml-opam/opam2web deployments
-- [ ] Setup staging version of opam.ocaml.org. (@mtelvers)
+- [X] Setup staging version of opam.ocaml.org. (@mtelvers)
 - [X] trigger rebuilds via ocurrent watching ocaml/platform-blog (@tmcgilchrist) https://github.com/ocurrent/ocurrent-deployer/pull/107
 
 ## Docs bulk building:
