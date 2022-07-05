@@ -1,5 +1,5 @@
 *URL: <https://opam.ocaml.org>*  
-*Maintainers: Louis Gesbert, Thomas Gazagnaire, Anil Madhavapeddy, David Sheets*
+*Maintainers: Louis Gesbert, Thomas Gazagnaire, Anil Madhavapeddy, Mark Elvers, David Allsopp*
 
 Website and server infrastructure for OPAM, the OCaml Package Manager.
 
