@@ -28,7 +28,7 @@ docker context use awsecs
 
 Visit AWS Certificate Manager and create SSL certificates for the required domain names.  In order to prove ownership you must have access to the DNS records of the domain and temporarily publish validation CNAME records.  The result of this process will yield an ARN number such as `arn:aws:acm:us-east-1:867081712685:certificate/941be8db-4733-49c9-b634-43ff0537890c` which needs to be inserted into the Docker compose file (see below).
 
-Create a folder `opam` then within it create `docker-compose.yaml` as follows
+Create create `docker-compose.yaml` as follows
 
 ```
 version: '3.4'
@@ -69,6 +69,6 @@ x-aws-cloudformation:
 Create the stack
 
 ```
-docker compose up
+docker compose -p opam-3 up
 ```
 
