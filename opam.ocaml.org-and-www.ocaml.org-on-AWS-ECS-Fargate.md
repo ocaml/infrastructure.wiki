@@ -1,4 +1,4 @@
-This note details the manual deployment of a Docker container on AWS ECS Fargate.  These steps are completed automatically via the OCaml Deployer pipeline running at <https://deploy.ci.ocaml.org>
+This note details the manual deployment of a Docker container on AWS ECS Fargate.  These steps are completed automatically via the OCaml Deployer pipeline running at <https://deploy.ci.ocaml.org>.  Instructions are available available for a [non-AWS deployment](https://github.com/ocaml/infrastructure/wiki/opam.ocaml.org-and-www.ocaml.org-on-AWS-ECS-Fargate)
 
 # Docker
 
