@@ -58,7 +58,7 @@ A staging version is built on the same machine using CNAME `staging.opam.ocaml.o
 
 ECS Fargate allows Docker containers to be deployed directly to AWS without any need to manage the host machines or load balancer.  Our deployment creates two instances of the Docker container and a load balancer for both the live and the staging site.  This implementation is available via https://opam-3.ocamllabs.io and https://opam-3-staging.ocamllabs.io.
 
-A step-by-step deployment is given on [OPAM on AWS ECS Fargate][]
+A step-by-step deployment is given on the [Fargate setup page][]
 
 [infrastructure wiki]: https://github.com/ocaml/infrastructure/wiki/Infrastructure-Change-Tracking#migrate-opamocamlorg
-[OPAM on AWS ECS Fargate]: https://github.com/ocaml/infrastructure/wiki/OPAM-on-AWS-ECS-Fargate
+[Fargate setup page]: https://github.com/ocaml/infrastructure/wiki/opam.ocaml.org-and-www.ocaml.org-on-AWS-ECS-Fargate
