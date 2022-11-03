@@ -1,3 +1,5 @@
+**Status: currently decommissioned.**
+
 # Discord OCaml Bot Server
 
 Address: `discord.ocaml.org` or `162.209.96.108`
