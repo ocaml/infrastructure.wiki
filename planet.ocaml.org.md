@@ -1,5 +1,6 @@
 *URL: <http://planet.ocaml.org>*  
 *Maintainers: Sylvain Le Gall*
+*Status:* Decommissioned.
 
 Sub-domain points to http://planet.ocamlcore.org (as part of the forge
 migration will soon be hosted with forge.ocaml.org)
