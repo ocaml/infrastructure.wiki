@@ -1,3 +1,4 @@
+**Status: Decommissioned and inactive**
 *URL: <http://planet.ocaml.org>*  
 *Maintainers: Sylvain Le Gall*
 *Status:* Decommissioned.
