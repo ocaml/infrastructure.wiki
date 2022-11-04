@@ -30,6 +30,8 @@ We deploy both Caddy and the website using a single Docker stack which is deploy
       copy:
         src: Caddyfile
         dest: /etc/caddy/Caddyfile
+      notify:
+        - restart caddy
     - name: set up infrastructure stack
       docker_stack:
         name: infra
