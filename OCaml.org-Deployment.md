@@ -6,7 +6,7 @@ docker run --rm -it -p 8080:8080 ocurrent/v3.ocaml.org-server:live
 
 This makes the website available at http://127.0.0.1:8080.
 
-To provide HTTPS, a reverse proxy can be used such as Nginx or Caddy.  We use Caddy as it has automatic certificate provision and renewal.
+To provide HTTPS, a reverse proxy can be used such as Nginx or Caddy.  We use Caddy as it has automatic certificate provisioning and renewal.
 
 The `Caddyfile` lists the expected domain names and the internal name of the Docker container.  The complete file is shown below.
 
