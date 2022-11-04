@@ -4,7 +4,7 @@ OCaml.org is a single Docker container which exposes the website on port 8080.  
 docker run --rm -it -p 8080:8080 ocurrent/v3.ocaml.org-server:live
 ```
 
-This makes the website available at http://<ip>:8080.
+This makes the website available at http://127.0.0.1:8080.
 
 To provide HTTPS, a reverse proxy can be used such as Nginx or Caddy.  We use Caddy as it has automatic certificate provision and renewal.
 
