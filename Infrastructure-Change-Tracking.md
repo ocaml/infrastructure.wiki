@@ -18,7 +18,7 @@
 - [X] opam-3.ocaml.org rebuilds via deploy.ci.ocaml.org (@tmcgilchrist)
 - [x] trigger rebuilds via ocurrent watching ocaml/opam-repository (@tmcgilchrist) https://github.com/ocurrent/ocurrent-deployer/pull/107
 - [x] test generated images via opam init pointing to opam-3.ocaml.org
-- [ ] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
+- [x] cut over opam.ocaml.org DNS to point to opam-3.ocaml.org and test that live site serves package archives.
 - [X] move images.ci.ocaml.org deployment from ci3.ocamllabs.io to deploy.ci.ocaml.org
 - [X] provide deploy.ci.ocaml.org notifications to slack / matrix 
 - [ ] Migrate ocaml.org images into official ocaml ops account.
@@ -34,7 +34,7 @@
 
 ## Future ocaml.org infrastructure maintenance:
 - [X] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
-- [ ] watch.ocaml.org needs some deployment help
+- [X] watch.ocaml.org needs some deployment help
 - [ ] add status.ocaml.org for monitoring
 - [ ] remove forge.ocaml dns entries (@avsm)
 - [ ] decommission oauth.ocaml.org (@avsm)
