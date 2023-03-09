@@ -1,5 +1,7 @@
 # Q1 2022
 
+**Retired** any new work requests to be raised as [issues](https://github.com/ocaml/infrastructure/issues).
+
 ## deploy v3.ocaml.org:
 
 - [x] github ocaml/ocaml.org repo renamed to ocaml/v2.ocaml.org/. (@avsm) 
