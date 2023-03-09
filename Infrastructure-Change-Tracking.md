@@ -35,12 +35,12 @@
 ## Future ocaml.org infrastructure maintenance:
 - [X] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
 - [X] watch.ocaml.org needs some deployment help
-- [ ] add status.ocaml.org for monitoring
+- [X] ~~add status.ocaml.org for monitoring~~ Moved to https://github.com/ocaml/infrastructure/issues/31
 - [ ] remove forge.ocaml dns entries (@avsm)
 - [ ] decommission oauth.ocaml.org (@avsm)
 - [ ] decommission opam-0.ocaml.org (@avsm)
-- [ ] inbox.ocaml.org needs to be migrated from rackspace
-- [ ] move staging.ocaml.org to work with v3.ocaml.org
+- [X] ~~inbox.ocaml.org needs to be migrated from rackspace~~ Moved to https://github.com/ocaml/infrastructure/issues/15
+- [ ] ~~move staging.ocaml.org to work with v3.ocaml.org~~ (@tmgilchrist)
 - [ ] discord bot on discord.ocaml.org
 - [ ] figure out what www2.ocaml.org is pointing to (@avsm)
 - [ ] remove planet.ocaml.org dns (@avsm)
