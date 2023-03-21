@@ -29,10 +29,11 @@
 - [X] trigger rebuilds via ocurrent watching ocaml/platform-blog (@tmcgilchrist) https://github.com/ocurrent/ocurrent-deployer/pull/107
 
 ## Docs bulk building:
-- [ ] remove docs-dream.ocaml.org from DNS.
-- [ ] docs-staging: move away from caelum.
-- [ ] docs-ci: plan for moving from eumache.cl.cam.ac.uk to building on ocurrent cluster
-- [ ] move status.ci3.ocamllabs.io to status.ci.ocaml.org
+Moved to issues on https://github.com/ocurrent/ocaml-docs-ci/issues
+- [X] remove docs-dream.ocaml.org from DNS.
+- [X] docs-staging: move away from caelum.
+- [X] docs-ci: plan for moving from eumache.cl.cam.ac.uk to building on ocurrent cluster
+- [X] move status.ci3.ocamllabs.io to status.ci.ocaml.org
 
 ## Future ocaml.org infrastructure maintenance:
 - [X] Migrate docker base images to deploy.ci.ocaml.org server (@tmcgilchrist)
